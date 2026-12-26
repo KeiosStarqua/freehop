@@ -1,0 +1,1911 @@
+[
+  {
+    "title": "Freenet Decentralized Mail Interface",
+    "snippet": "A decentralized, private mail application interface on Freenet allowing users to create identities and import contacts with secure key backups.",
+    "tags": [
+      "decentralized",
+      "mail",
+      "privacy",
+      "security",
+      "freenet"
+    ],
+    "contract_id": "122f6AR7PyF8d8mhczuNQM4xrLtBf5t8g2iB7PEVT7KC",
+    "path": "/"
+  },
+  {
+    "title": "Corruptionaires Collection",
+    "snippet": "A curated gallery of limited edition collectible cards depicting oligarchs and kleptocrats, issued as NFTs in a set called Corruptionaires.",
+    "tags": [
+      "nft",
+      "collectibles",
+      "cards",
+      "art",
+      "cryptocurrency"
+    ],
+    "contract_id": "2JePE6zkMTcqHZU4AGWjehEQyuscLKeXjTpb55ogq9Ks",
+    "path": "/"
+  },
+  {
+    "title": "Mark Allenby Multi-App Hub",
+    "snippet": "A web-based hub offering calculators for cubic weight, GST/VAT for selected countries, and temperature conversion.",
+    "tags": [
+      "calculator",
+      "cubic weight",
+      "gst",
+      "vat",
+      "temperature"
+    ],
+    "contract_id": "2cWYjTrzKsSMouWukdcE5RHmZQcYsYEZ1yNraepvRhpW",
+    "path": "/"
+  },
+  {
+    "title": "Indiana's $5.9 Billion Bank Failure: United Fidelity",
+    "snippet": "A detailed report on the failure of United Fidelity Bank, a $5.9 billion Indiana savings bank, including ownership, regulatory actions, and financial impacts.",
+    "tags": [
+      "bank failure",
+      "united fidelity",
+      "indiana",
+      "financial report",
+      "regulation"
+    ],
+    "contract_id": "2k8CkgHVmtVYFdDrqU3MPPfe8uyXqnMywipHEtDZgrBW",
+    "path": "/"
+  },
+  {
+    "title": "Anonymous Freenet Interviews",
+    "snippet": "A single-page blog on Freenet featuring anonymous interviews discussing experiences with P2P and decentralized applications.",
+    "tags": [
+      "freenet",
+      "p2p",
+      "decentralization",
+      "interviews",
+      "opensource"
+    ],
+    "contract_id": "2pth6E5wUoA39RLuJsMYoDB8b3nMxjYQ8YaEyC6MZWtZ",
+    "path": "/"
+  },
+  {
+    "title": "Quorum: group polls",
+    "snippet": "Quorum is a free, encrypted group polling application that operates on the Freenet network without requiring user accounts.",
+    "tags": [
+      "polls",
+      "group",
+      "encryption",
+      "freenet",
+      "app"
+    ],
+    "contract_id": "32ALWJTczoxYERWoR15dscUMu7h5FtDDHdhFdZ4xsMiy",
+    "path": "/"
+  },
+  {
+    "title": "Unpopular And Unsure: What The Polls, The Defectors And The Voter Rolls Say Before November",
+    "snippet": "A political analysis article discussing polling data, voter sentiment, and election-related issues ahead of the November 2026 election.",
+    "tags": [
+      "politics",
+      "polls",
+      "elections",
+      "voter sentiment",
+      "2026"
+    ],
+    "contract_id": "32huHPpdPupHDjFCfrUna9rCLbPt82ZCTnqpTe2iE6KS",
+    "path": "/"
+  },
+  {
+    "title": "Freenet Backgammon Network Play",
+    "snippet": "An online backgammon game interface allowing users to play against others through the Freenet network.",
+    "tags": [
+      "backgammon",
+      "online game",
+      "freenet",
+      "network play",
+      "multiplayer"
+    ],
+    "contract_id": "38czsTGsDqUtMyd1TzW4BwX3t1rGd12QuNen7mbn2jcb",
+    "path": "/"
+  },
+  {
+    "title": "Mootopia text-based interface",
+    "snippet": "A text-based interactive environment where users create identities and navigate or build virtual rooms using commands.",
+    "tags": [
+      "text interface",
+      "virtual environment",
+      "interactive",
+      "identity",
+      "commands"
+    ],
+    "contract_id": "3Aos5YiV41SzwZTqy7zYdwewCCmMpDE1Smd73CHvuNeR",
+    "path": "/"
+  },
+  {
+    "title": "Feral Furnace Cookbook",
+    "snippet": "A collection of offline recipes for the Feral Furnace including chicken wings, pancakes, and gravy.",
+    "tags": [
+      "cooking",
+      "recipes",
+      "offline",
+      "food",
+      "freenet"
+    ],
+    "contract_id": "3DxKGsggsbPeP1P3VFBLTTBMubtpmNY2ePPH3fSVHWNu",
+    "path": "/"
+  },
+  {
+    "title": "Epstein Enablers, Coverups and Perps NFT Collection",
+    "snippet": "A collection of digital cards or NFTs depicting individuals associated with Jeffrey Epstein, categorized as enablers, coverups, or perpetrators, each with a brief description and a bitcoin price.",
+    "tags": [
+      "nft",
+      "jeffrey epstein",
+      "digital cards",
+      "cryptocurrency",
+      "controversy"
+    ],
+    "contract_id": "3Hg3Pqm1kT6DDDv86tCQkLSCMumYBbvac1LxJN5BGXtr",
+    "path": "/"
+  },
+  {
+    "title": "Northstar on Freenet",
+    "snippet": "A webpage describing Northstar, a web browser written in C for browsing both the web and Freenet, served without a server on the Freenet network.",
+    "tags": [
+      "freenet",
+      "web browser",
+      "decentralized",
+      "deep web",
+      "software"
+    ],
+    "contract_id": "3VgtmdXDHDEW3atupXiEThTneSheFtNfV2UiZxSJr7dh",
+    "path": "/"
+  },
+  {
+    "title": "Contract Watch",
+    "snippet": "A tool to subscribe to and inspect Freenet contracts in real time by connecting to a local node.",
+    "tags": [
+      "freenet",
+      "contracts",
+      "real-time",
+      "monitoring",
+      "network"
+    ],
+    "contract_id": "3oPRKFjgAcEYymJiZ3woXZnE4pcMbY7NUcF3RdVxULwC",
+    "path": "/"
+  },
+  {
+    "title": "FoldPress writing editor",
+    "snippet": "A minimalist online editor interface for writing and publishing text content.",
+    "tags": [
+      "writing",
+      "editor",
+      "publishing",
+      "minimalist",
+      "text"
+    ],
+    "contract_id": "3pV7S15wjejZL4FruqNQXfVLL1B2DE2RYgBsi5VpjbkV",
+    "path": "/"
+  },
+  {
+    "title": "Freefold - Freenet",
+    "snippet": "Freefold is a community platform built on Freenet that is currently closed and no longer active.",
+    "tags": [
+      "freenet",
+      "community",
+      "platform",
+      "announcement",
+      "closure"
+    ],
+    "contract_id": "3r7gQq3qsrtbCuD9R3BQ8HxDvYh6rjYzH5siCdgQMJs7",
+    "path": "/"
+  },
+  {
+    "title": "Pixie image sharing on Freenet",
+    "snippet": "Pixie is a tool for sharing images on Freenet with options for public or encrypted sharing and image compression to WebP format.",
+    "tags": [
+      "image sharing",
+      "freenet",
+      "encryption",
+      "webp",
+      "privacy"
+    ],
+    "contract_id": "4NMu7hGUwBswEwQQKK4H7PVbucXq6d8ERKzRRWX5RDFD",
+    "path": "/"
+  },
+  {
+    "title": "Volts Page",
+    "snippet": "A webpage listing various science and technology-related video series and topics, including astrophysics, ghost towns, and sustainable technologies.",
+    "tags": [
+      "science",
+      "technology",
+      "astrophysics",
+      "sustainability",
+      "videos"
+    ],
+    "contract_id": "4SATHmhwC7CUCsqqjGiXeoteA7RneVoYoVJdV5Utr2pL",
+    "path": "/"
+  },
+  {
+    "title": "Black Vajra Projects Freenet Git",
+    "snippet": "A Freenet Git repository hosting source code for SableLinux, Freenet Backgammon, and BOINC development tools.",
+    "tags": [
+      "freenet",
+      "git",
+      "linux",
+      "software development",
+      "peer-to-peer"
+    ],
+    "contract_id": "4ePLAYrczu6yNRuoFk8J7aWFinPHH6sBGQQ4jbYEDxUu",
+    "path": "/"
+  },
+  {
+    "title": "N.A.V.A. SUB0PT1MAL+ Narrative Audio Visual Art",
+    "snippet": "A collection of six indexed narrative audio-visual artworks depicting post-apocalyptic and speculative fiction themes with drawings, audio, and text.",
+    "tags": [
+      "audio visual art",
+      "narrative",
+      "drawing",
+      "post-apocalyptic",
+      "speculative fiction"
+    ],
+    "contract_id": "4ksJFjsd63kE5ZLfQEekujqWbLauK5DoPT5uuFWtFtHc",
+    "path": "/"
+  },
+  {
+    "title": "The Swap Manual",
+    "snippet": "A manual providing guidance on replacing common surveillance-prone software and services with privacy-focused alternatives and operational security practices.",
+    "tags": [
+      "privacy",
+      "security",
+      "surveillance",
+      "software",
+      "manual"
+    ],
+    "contract_id": "54oN2jughCgPXSbgVs7ja651nsoiwpBWeFXxrb58ZmSF",
+    "path": "/"
+  },
+  {
+    "title": "freenet-assets — shared font bundles",
+    "snippet": "A collection of shared, content-addressed immutable font bundles identified by hashes for use in applications.",
+    "tags": [
+      "fonts",
+      "content-addressed",
+      "immutable",
+      "software",
+      "assets"
+    ],
+    "contract_id": "5V6qG8D1LBWejWHqDoLteJLRaG6TwHsCiV5191rii15P",
+    "path": "/"
+  },
+  {
+    "title": "Freenet Contracts Radar",
+    "snippet": "A web-based dashboard displaying statistics and activity related to contracts, web apps, and peers on the Freenet decentralized network.",
+    "tags": [
+      "freenet",
+      "decentralized network",
+      "contracts",
+      "web apps",
+      "peer-to-peer"
+    ],
+    "contract_id": "5cdjJ85tJ7VGrLbHEvofxtyrAowsTyXuj4UZ7ZjQ2QnL",
+    "path": "/"
+  },
+  {
+    "title": "Great Debunker - Fringe Science Review",
+    "snippet": "A website presenting live video discussions that critically examine and debunk various fringe science claims such as aliens, Bigfoot, telepathy, and free energy.",
+    "tags": [
+      "skepticism",
+      "fringe science",
+      "debunking",
+      "science",
+      "critical thinking"
+    ],
+    "contract_id": "5dYGghg7gWABAqoy2Vca8RHvuk5Vqz3yX4uc2vcHpU6b",
+    "path": "/"
+  },
+  {
+    "title": "Section 601: FBI Hack Report",
+    "snippet": "A detailed report on a claimed cyberattack against the FBI's job application portal, including alleged data breaches and their implications.",
+    "tags": [
+      "cybersecurity",
+      "data breach",
+      "fbi",
+      "hack",
+      "report"
+    ],
+    "contract_id": "5eAr6Gy1He395jE1seoPLBA9kkD7kwQTT9w2YskB1EuD",
+    "path": "/"
+  },
+  {
+    "title": "Photo Portfolio",
+    "snippet": "A collection of photographs showcasing various landscapes and moments.",
+    "tags": [
+      "photography",
+      "portfolio",
+      "landscapes",
+      "nature",
+      "art"
+    ],
+    "contract_id": "5obiCf6B83QPFxEKsVWH234Bg2XnGFvg23JvYgdmKcNR",
+    "path": "/"
+  },
+  {
+    "title": "Freenet Shell JavaScript Integration",
+    "snippet": "This resource contains JavaScript code related to the Freenet project's sandboxed app frame, handling tab titles and geolocation API proxying via postMessage to the shell.",
+    "tags": [
+      "freenet",
+      "javascript",
+      "sandbox",
+      "geolocation",
+      "iframe"
+    ],
+    "contract_id": "5upcE6TpQWLj1XerjtyZjQg8DZKkDy1Rz1dV7zYUdbXQ",
+    "path": "/"
+  },
+  {
+    "title": "Friday The 13th: The Ground Stop, The Router And The Answers Still Missing",
+    "snippet": "A detailed report on the November 13, 2026 FAA ground stop of all U.S. departures, examining the timeline, official explanations, staff reactions, and related events.",
+    "tags": [
+      "aviation",
+      "faa",
+      "ground stop",
+      "telecommunications",
+      "investigation"
+    ],
+    "contract_id": "5usk31cTeYFreKWp6bnSfFZdBS8bY3wav5pKUySNhuwZ",
+    "path": "/"
+  },
+  {
+    "title": "Freenet Shell JavaScript Injection",
+    "snippet": "This resource contains JavaScript code snippets related to the Freenet shell environment, including scripts for managing document titles and geolocation API shims within sandboxed app frames.",
+    "tags": [
+      "javascript",
+      "freenet",
+      "sandbox",
+      "geolocation",
+      "webapi"
+    ],
+    "contract_id": "5zEB23RZD9MR7c3BAGvr5nhLsqQETB3HzF93tE84mANp",
+    "path": "/"
+  },
+  {
+    "title": "FreeChess",
+    "snippet": "FreeChess is a decentralized online chess platform running on Freenet with no central server, showing live games, player rankings, and profiles.",
+    "tags": [
+      "chess",
+      "online game",
+      "decentralized",
+      "freenet",
+      "multiplayer"
+    ],
+    "contract_id": "68i7VVAF3rDF47TqnKCys8ewXewEacJqkVcF6wXZsE1J",
+    "path": "/"
+  },
+  {
+    "title": "Skandragon's Freenet Development Notes",
+    "snippet": "A collection of technical design patterns and development notes related to Freenet applications and contracts.",
+    "tags": [
+      "freenet",
+      "development",
+      "design patterns",
+      "wasm",
+      "contracts"
+    ],
+    "contract_id": "6EciDxdWyCvWyHPN2MB3Jzuq6uftrF3iFr5u2iyQdTDf",
+    "path": "/"
+  },
+  {
+    "title": "ante proof-of-work for Freenet identities",
+    "snippet": "A small mandatory proof-of-work system for Freenet identities that provides a lightweight cost commitment for actions without requiring a central authority.",
+    "tags": [
+      "freenet",
+      "proof-of-work",
+      "identity",
+      "decentralized",
+      "cryptography"
+    ],
+    "contract_id": "6Ffg43GVU9Zec9VTbaVKaWATrz4p7YcShaKEYUZ73EXg",
+    "path": "/"
+  },
+  {
+    "title": "Freenet Store Interface",
+    "snippet": "This resource appears to be a user interface for browsing and managing a store on the Freenet network.",
+    "tags": [
+      "freenet",
+      "store",
+      "interface",
+      "browsing",
+      "reputation"
+    ],
+    "contract_id": "6FzSeAUKcqJrveKyU8RJgGKc5jRB1Z2juvxXtwTA4Em9",
+    "path": "/"
+  },
+  {
+    "title": "Mathematics and Science Concepts List",
+    "snippet": "A list of names, terms, and concepts related to mathematics, physics, and notable scientists.",
+    "tags": [
+      "mathematics",
+      "science",
+      "physics",
+      "history",
+      "concepts"
+    ],
+    "contract_id": "6KXdAHPyd37pXRxFhh6bgC1X8nsmXztXk4goxbgdPS34",
+    "path": "/e540cdd1328b2b21.html"
+  },
+  {
+    "title": "The Cornell Case: One Night At A Frat House And The Institutions Around It",
+    "snippet": "A detailed report on a 2024 alleged sexual assault at a Cornell fraternity house, covering the timeline, involved parties, institutional responses, and subsequent legal actions up to 2026.",
+    "tags": [
+      "report",
+      "sexual assault",
+      "cornell university",
+      "lawsuit",
+      "fraternity"
+    ],
+    "contract_id": "6Pk6VixQVWow2QAAAF8tCpXiAhDnFAbSeQc6iKxCGAbj",
+    "path": "/"
+  },
+  {
+    "title": "The Genius Myth: What Elon Musk Actually Built And Who Paid For It",
+    "snippet": "An investigative article examining Elon Musk's role in founding Tesla and SpaceX, the public funding received by his companies, and the factual record of his achievements and claims.",
+    "tags": [
+      "elon musk",
+      "tesla",
+      "spacex",
+      "public funding",
+      "technology history"
+    ],
+    "contract_id": "6SBZyE38JPU3tYGuYtQqKn5pprk9uge94DKVjusdKQzo",
+    "path": "/"
+  },
+  {
+    "title": "Freenet Test DApp",
+    "snippet": "A simple test website on the Freenet decentralized network demonstrating webapp publishing and in-place updates.",
+    "tags": [
+      "freenet",
+      "decentralized",
+      "webapp",
+      "dapp",
+      "sync"
+    ],
+    "contract_id": "6VBUASEmkDAbX78UYDPdFd4srsiMHBUcjd4WdtwhUvSS",
+    "path": "/"
+  },
+  {
+    "title": "Freenet Shell JavaScript Injection",
+    "snippet": "This resource contains JavaScript code related to the Freenet project's sandboxed app frame, handling document title updates and geolocation API shimming via postMessage communication with the shell.",
+    "tags": [
+      "freenet",
+      "javascript",
+      "sandbox",
+      "geolocation",
+      "postmessage"
+    ],
+    "contract_id": "6XaXHMtpWkT4UfqxoYC5p2Qo5StxKP9UaRn9vTxYWkj",
+    "path": "/"
+  },
+  {
+    "title": "FreeHole Decentralized File Transfer on Freenet",
+    "snippet": "A web interface for FreeHole, a decentralized, end-to-end encrypted file transfer service on Freenet with a 100MB file size limit.",
+    "tags": [
+      "file transfer",
+      "decentralized",
+      "encryption",
+      "freenet",
+      "software"
+    ],
+    "contract_id": "6d7GS576m4QBnsHh6fjdYYJfBZbCkR1W7Cu2xaqa78sp",
+    "path": "/"
+  },
+  {
+    "title": "Locked In: Adobe's Exit Fee, The AI Clones, The Legal Fight And The Operating System",
+    "snippet": "An article discussing Adobe's $150 million settlement over hidden cancellation fees, AI-generated clones of Adobe and Microsoft Office software, and related legal and operating system issues.",
+    "tags": [
+      "adobe",
+      "software",
+      "legal",
+      "ai",
+      "subscription"
+    ],
+    "contract_id": "6f9h3k3wHpzQGwkMaNcHLYio6rMwDAgZa7LxahxHazZX",
+    "path": "/"
+  },
+  {
+    "title": "Libre Cookbook",
+    "snippet": "A collection of personal recipes categorized by type and dietary preference.",
+    "tags": [
+      "recipes",
+      "cooking",
+      "vegan",
+      "vegetarian",
+      "healthy"
+    ],
+    "contract_id": "6hgbVZ7uvMcfXXwRsitSDC28d7yz1HCbiQYQLk3vXjXe",
+    "path": "/"
+  },
+  {
+    "title": "JSON Formatter, Validator & Builder",
+    "snippet": "This resource provides tools for formatting, validating, and building JSON structures.",
+    "tags": [
+      "json",
+      "formatter",
+      "validator",
+      "builder",
+      "freenet"
+    ],
+    "contract_id": "6kpNSugaz4a9dcQ4bwgP3yz9Mp8rzbFQGdKoidhAWKqk",
+    "path": "/"
+  },
+  {
+    "title": "Bitcoin transaction proof on Freenet",
+    "snippet": "This page shows a Bitcoin transaction with proof of inclusion in block 336554, verified through data carried on Freenet.",
+    "tags": [
+      "bitcoin",
+      "blockchain",
+      "transaction",
+      "freenet",
+      "proof"
+    ],
+    "contract_id": "6s9q7nSCmPrHY85RfPjQpdHo7WTFabDCTtsJAzHXfuLN",
+    "path": "/"
+  },
+  {
+    "title": "What Is Freenet: The Founder Answers, And The Limits He Admits",
+    "snippet": "An article published on Freenet presenting an interview with its founder Ian Clarke discussing the peer-to-peer network's design, goals, limitations, and governance.",
+    "tags": [
+      "freenet",
+      "peer-to-peer",
+      "interview",
+      "internet",
+      "decentralization"
+    ],
+    "contract_id": "6sZXi2sHiPHdTLJiWKfY2cxvS6NKW5t6hPcoDWiv7xa6",
+    "path": "/"
+  },
+  {
+    "title": "Freenet FreePlace Chat and Pixel Art Board",
+    "snippet": "A collaborative pixel art board with chat functionality hosted on Freenet, featuring user discussions about templates, mobile app development, and contract versions.",
+    "tags": [
+      "freenet",
+      "pixel art",
+      "chat",
+      "collaboration",
+      "decentralized"
+    ],
+    "contract_id": "6xAnuGyjYvSjoPhtZhdpD5bPgSSdpEUsUSHDvoubsAAM",
+    "path": "/"
+  },
+  {
+    "title": "FreePaste",
+    "snippet": "A decentralized text sharing service on Freenet allowing creation of immutable public pastes without accounts or tracking.",
+    "tags": [
+      "decentralized",
+      "text sharing",
+      "immutable",
+      "plaintext",
+      "freenet"
+    ],
+    "contract_id": "73UWbaGmYANsmdfDzgUb1ArjsTGzAYeAhmnt9BZHYNpg",
+    "path": "/"
+  },
+  {
+    "title": "GeoLattice Decentralized Civic Map",
+    "snippet": "GeoLattice is a decentralized civic mapping platform on Freenet focused on community-contributed geographic data with features for adding and inspecting map layers and points.",
+    "tags": [
+      "mapping",
+      "decentralized",
+      "civic",
+      "geospatial",
+      "freenet"
+    ],
+    "contract_id": "757fEs3yQBnuP6bceyair8KWigV7dvyKMh4u2ceuYnBN",
+    "path": "/"
+  },
+  {
+    "title": "Fifty Million Voters: What Gen Z Inherited, How They Cope And What Stands Between Them And The Ballot",
+    "snippet": "An article discussing the political attitudes, challenges, and voting behavior of approximately 50 million American voters aged 18 to 29, including mental health, economic issues, and voting barriers.",
+    "tags": [
+      "politics",
+      "gen z",
+      "voting",
+      "mental health",
+      "economics"
+    ],
+    "contract_id": "7BG7GZaGCCM4SkUqwuKoH12jtWF2ABBwVTeJPFwTrCcd",
+    "path": "/"
+  },
+  {
+    "title": "Group (mathematics)",
+    "snippet": "This resource provides an overview of the mathematical concept of a group, including its definition, examples, historical context, and related topics in group theory.",
+    "tags": [
+      "mathematics",
+      "group theory",
+      "algebra",
+      "symmetry",
+      "mathematical structures"
+    ],
+    "contract_id": "7TtoouCohnfycniuY3AdmwCAfGnxQYx28b1oTYePguFS",
+    "path": "/3661bed28c6e0657.html"
+  },
+  {
+    "title": "FreeChess Online Chess Platform",
+    "snippet": "FreeChess is an online platform for playing chess games with other users in real time.",
+    "tags": [
+      "chess",
+      "online games",
+      "multiplayer",
+      "board games",
+      "gaming"
+    ],
+    "contract_id": "7W1sAtHoKkpuZupTAAFspevzAuwEkCBLEnFUXfu1xLuc",
+    "path": "/"
+  },
+  {
+    "title": "Screen recording 2026-11-28",
+    "snippet": "A screen recording video file in H.264 MP4 format dated 2026-11-28 with a duration of 92 seconds and resolution 2546×1320 is hosted on Freenet.",
+    "tags": [
+      "screen recording",
+      "video",
+      "mp4",
+      "h264",
+      "freenet"
+    ],
+    "contract_id": "7ccL6MDXc2wi4h14asbDgQ86EMsWZYgsj6QWGUCBgNnr",
+    "path": "/"
+  },
+  {
+    "title": "Decentralized Justice Framework",
+    "snippet": "This document outlines a libertarian framework for decentralized justice, proposing a system based on a web of trust, arbitration, and decentralized enforcement.",
+    "tags": [
+      "justice",
+      "decentralization",
+      "libertarian",
+      "trust",
+      "governance"
+    ],
+    "contract_id": "7xjHyTL7tbVPawT6thczkyyYBkMGGpbS5m4kmbL1bYTi",
+    "path": "/"
+  },
+  {
+    "title": "Freenet 1.0: We Tested a Website Without a Central Server",
+    "snippet": "An article describing a test of Freenet 1.0's decentralized web hosting system, demonstrating that a static HTML page remained accessible after the original author node went offline.",
+    "tags": [
+      "freenet",
+      "decentralized web",
+      "internet culture",
+      "web hosting",
+      "digital preservation"
+    ],
+    "contract_id": "86uMprdcKbjywuuuhmTPS3FSXyCsstZLYvjMt1WSJuVP",
+    "path": "/"
+  },
+  {
+    "title": "whoiam Freenet persona manager",
+    "snippet": "A Freenet-based service for managing a single user persona with avatar, name, and bio that updates across apps without accounts or servers.",
+    "tags": [
+      "freenet",
+      "persona",
+      "identity",
+      "decentralized",
+      "profile"
+    ],
+    "contract_id": "87upyDfYzYHVY1Ypu9knhGUGRdydz54FHrBB6Bp2VBTg",
+    "path": "/"
+  },
+  {
+    "title": "The AI Sell-Off: An Estimated $2.5 Trillion Lost In One Day",
+    "snippet": "A detailed report on the Nasdaq's 5.5 percent drop on November 5, 2026, including estimated market value losses, affected companies, and differing media estimates.",
+    "tags": [
+      "stock market",
+      "nasdaq",
+      "financial report",
+      "technology stocks",
+      "market crash"
+    ],
+    "contract_id": "8CW7uEfYoc4sZhRmtbuUEbKPsA3NfqjHLTw2wi1Hj513",
+    "path": "/"
+  },
+  {
+    "title": "Freenet Directory",
+    "snippet": "A user-curated directory of applications, creative projects, and writings available on the Freenet decentralized network.",
+    "tags": [
+      "freenet",
+      "directory",
+      "decentralized",
+      "apps",
+      "community"
+    ],
+    "contract_id": "8cm4NVMbsL4edQ82TXeR9ErCYoadnS8HzCs5BtkguYdm",
+    "path": ""
+  },
+  {
+    "title": "Freenet Idle",
+    "snippet": "Freenet Idle is a browser-based game where players manage a hero, engage in missions, and track resources like gold and essence.",
+    "tags": [
+      "game",
+      "freenet",
+      "browser",
+      "roleplaying",
+      "resources"
+    ],
+    "contract_id": "8j56dAN4iDy3z5Wt2ij4GCGM3Q3PyAo4XyxTmChJq5nz",
+    "path": "/"
+  },
+  {
+    "title": "Freebird decentralized microblogging on Freenet",
+    "snippet": "Freebird is a decentralized microblogging app on Freenet allowing users to post short messages, follow authors, and engage in threaded conversations without a central server.",
+    "tags": [
+      "microblogging",
+      "freenet",
+      "decentralized",
+      "peer-to-peer",
+      "social"
+    ],
+    "contract_id": "8nXH9SDHE28yPVbudRJDnf3mJi1AFZeV9EYGsqeya1Nv",
+    "path": "/"
+  },
+  {
+    "title": "Stadium Veto: Who Decides What Artists Can Say About Gaza",
+    "snippet": "An article discussing the controversy surrounding a rapper's statements about Gaza during a 2026 stadium tour, the reactions from NFL owners and promoters, and the resulting cancellations and artist withdrawals.",
+    "tags": [
+      "music",
+      "free speech",
+      "controversy",
+      "gaza",
+      "2026"
+    ],
+    "contract_id": "8nYjbo1hWNQLeZHn3Cd5ezAzcAXJQ2CoVBdHnLsWNbeS",
+    "path": "/"
+  },
+  {
+    "title": "clover-search",
+    "snippet": "A search engine interface for Freenet that indexes and searches content across the network.",
+    "tags": [
+      "search",
+      "freenet",
+      "index",
+      "peer-to-peer",
+      "distributed"
+    ],
+    "contract_id": "933fpshxJ83kA3CAPRqLqqPJge1bbdbZtqLwDAfZsEvN",
+    "path": "/"
+  },
+  {
+    "title": "Lula's Army: How A Campaign Taught Millions To Work The Feed",
+    "snippet": "An article discussing the digital campaign tactics used by Lula's supporters in Brazil's 2026 presidential election, including a large WhatsApp channel and court actions involving Meta.",
+    "tags": [
+      "politics",
+      "election",
+      "social media",
+      "brazil",
+      "campaign"
+    ],
+    "contract_id": "9DsKqeFSPsKcjNbTtX93Yvy4aP1ngArsUBgGeHrvUxot",
+    "path": "/"
+  },
+  {
+    "title": "Orto - Self-hosted Personal Workspace",
+    "snippet": "Orto is a self-hosted personal workspace on Freenet offering end-to-end encrypted notes, tasks, calendar, bookmarks, contacts, secrets, files, and blog features.",
+    "tags": [
+      "self-hosted",
+      "personal workspace",
+      "encrypted",
+      "notes",
+      "freenet"
+    ],
+    "contract_id": "9eBjDkH6ZXA6ehUyWBBjT6Xg4tQE4ALZjSsgXERds4yZ",
+    "path": "/"
+  },
+  {
+    "title": "FreePinion Browser Extension",
+    "snippet": "FreePinion is a browser side panel extension for public comments on web pages using Freenet, without a central server.",
+    "tags": [
+      "freenet",
+      "browser extension",
+      "comments",
+      "privacy",
+      "chat"
+    ],
+    "contract_id": "9ji1n5Pnuhje4k4GtsyW33tMp4CGGkhLAM6KCPCAQVrY",
+    "path": "/"
+  },
+  {
+    "title": "SableLinux",
+    "snippet": "SableLinux is a Linux distribution built from source with a security and penetration-testing toolchain, Wayland desktop, and GPU-accelerated AI inference stack.",
+    "tags": [
+      "linux",
+      "security",
+      "penetration testing",
+      "ai inference",
+      "open source"
+    ],
+    "contract_id": "9wgEyxtTho3dMfaQHm997MrwvnZLHCngYnkEVTYVr9sh",
+    "path": "/"
+  },
+  {
+    "title": "Field Manual No. 002 on Surveillance Systems",
+    "snippet": "A detailed manual describing surveillance technologies by Flock Safety, Axon, and Leonardo SignalTrace, their capabilities, vulnerabilities, and advocacy against mass surveillance.",
+    "tags": [
+      "surveillance",
+      "privacy",
+      "security",
+      "technology",
+      "advocacy"
+    ],
+    "contract_id": "A1p32xemH6zNBEUDXq6wKKprFPKrDsARwatdtgGVT3u1",
+    "path": "/"
+  },
+  {
+    "title": "VoxRedux Shared Voxel World",
+    "snippet": "An interactive shared voxel world hosted on Freenet allowing multiple users to build and modify a 3D grid with different block types and world rules.",
+    "tags": [
+      "voxel",
+      "3d",
+      "freenet",
+      "shared world",
+      "interactive"
+    ],
+    "contract_id": "A8dEtve74QcuRCHwTayZHJ7oDq8aXeTKD217WFDSBoS9",
+    "path": "/"
+  },
+  {
+    "title": "Hegemonikon",
+    "snippet": "Hegemonikon is an open-source developer and technical consultant focused on distributed infrastructure and cryptographic tools.",
+    "tags": [
+      "open source",
+      "distributed",
+      "infrastructure",
+      "cryptography",
+      "consulting"
+    ],
+    "contract_id": "AAzBdayT3fRQXoS684wnrGiMnTbhMXcn8VYojuiSo3F2",
+    "path": "/"
+  },
+  {
+    "title": "How I Built a Distributed Blog on Freenet with 11ty",
+    "snippet": "A detailed guide explaining how to publish and update a static blog on the Freenet distributed network using the 11ty static site generator.",
+    "tags": [
+      "freenet",
+      "distributed web",
+      "static site",
+      "11ty",
+      "blog"
+    ],
+    "contract_id": "AAzBdayT3fRQXoS684wnrGiMnTbhMXcn8VYojuiSo3F2",
+    "path": "/_posts/2026-06-12-first-freenet-blog/"
+  },
+  {
+    "title": "Grid identity creation",
+    "snippet": "A web interface for creating a user identity key on a node, used across craftworks apps, with an option to install a wallet called keycraft.",
+    "tags": [
+      "identity",
+      "node",
+      "craftworks",
+      "wallet",
+      "keycraft"
+    ],
+    "contract_id": "APwcSeyutY3TUK4fSqhm1PZaEZ1PaJNdZvqQdGNg4qnx",
+    "path": "/"
+  },
+  {
+    "title": "Hive on Freenet",
+    "snippet": "Hive is an open source project hosted on Freenet that operates without servers or central control.",
+    "tags": [
+      "opensource",
+      "freenet",
+      "decentralized",
+      "software",
+      "repository"
+    ],
+    "contract_id": "AqiX61ZEVgTVWudkbTqDv8w57vsQ24ZhjytEGVwzas7A",
+    "path": "/"
+  },
+  {
+    "title": "Who Owns CBS And CNN: The Ellison Deals, The 60 Minutes Changes And The Independence Pledge",
+    "snippet": "This resource details the acquisition of CBS and CNN by David Ellison's Skydance, covering the deals, management changes, regulatory approvals, and related political and legal issues.",
+    "tags": [
+      "media ownership",
+      "mergers",
+      "cbs",
+      "cnn",
+      "david ellison"
+    ],
+    "contract_id": "ArkexhKoJ6C5yprpyT212fQZucNXUT4M3zH7XWEoxyYS",
+    "path": "/"
+  },
+  {
+    "title": "GitForge on Freenet",
+    "snippet": "A web interface for browsing and managing git repositories hosted on the Freenet network with decentralized identity and repository features.",
+    "tags": [
+      "git",
+      "freenet",
+      "software development",
+      "decentralized",
+      "version control"
+    ],
+    "contract_id": "AtNJZ7PtZbuJKpuqtsWbrfK5VCkWmMiDcK42y1S7LdMk",
+    "path": "/"
+  },
+  {
+    "title": "Freenet Survival",
+    "snippet": "A browser-based game where players gather, craft, and survive in a shared world native to Freenet.",
+    "tags": [
+      "game",
+      "survival",
+      "crafting",
+      "freenet",
+      "multiplayer"
+    ],
+    "contract_id": "B75GGta1jmGWuHM5Y9VsLzobMEoLYWDPQ9CNRQGH3jy6",
+    "path": "/"
+  },
+  {
+    "title": "Craftworks on Freenet",
+    "snippet": "Craftworks is a suite of decentralized applications including chat, mail, documents, and media hosted on the Freenet network without central servers.",
+    "tags": [
+      "freenet",
+      "decentralized",
+      "chat",
+      "documents",
+      "media"
+    ],
+    "contract_id": "B8Y3M8Z3eDzXoxKDmJnU72ysWGzQ9xjpYWGkbkMaUiZr",
+    "path": "/"
+  },
+  {
+    "title": "Scripts and Tools Collection",
+    "snippet": "A collection of scripts and tools including image encryption/decryption, a passive screen recorder, and an LLM node for chat interaction.",
+    "tags": [
+      "encryption",
+      "image processing",
+      "screen recording",
+      "llm",
+      "tools"
+    ],
+    "contract_id": "BQ1igcRFeTZAKT4kd4MueWvLBPbk61G5oR4pADQVek1x",
+    "path": "/"
+  },
+  {
+    "title": "Freefold - Freenet",
+    "snippet": "Freefold is a community platform on Freenet that is currently closed and has posted an announcement regarding its status on Foldpress.",
+    "tags": [
+      "community",
+      "freenet",
+      "platform",
+      "announcement",
+      "closure"
+    ],
+    "contract_id": "BQSfdAxj696VenpLbU549RUmHCwETkGmtAJaGfZMHyfS",
+    "path": "/"
+  },
+  {
+    "title": "asocial",
+    "snippet": "A social networking platform on Freenet allowing users to publish posts, comment, like, and follow others within a decentralized environment.",
+    "tags": [
+      "social network",
+      "decentralized",
+      "freenet",
+      "posts",
+      "comments"
+    ],
+    "contract_id": "BhhLhAiMAcZaSEJ31Zwri59D3F3E112DY6w3J51iLJT9",
+    "path": "/"
+  },
+  {
+    "title": "Freenet Field Guide",
+    "snippet": "Independent overview site for learning the basics of Freenet and safe usage habits.",
+    "tags": [
+      "freenet",
+      "privacy",
+      "decentralization",
+      "publishing",
+      "network"
+    ],
+    "contract_id": "BsMFmVyhwqyKGvJeYnnx8FuACWA5AxHBHHGoUSCMTzG7",
+    "path": "/"
+  },
+  {
+    "title": "Freenet Contracts Documentation",
+    "snippet": "This page explains the concept of contracts in Freenet, describing how they define shared network state, valid changes, and synchronization logic using WebAssembly code.",
+    "tags": [
+      "freenet",
+      "contracts",
+      "network",
+      "webassembly",
+      "synchronization"
+    ],
+    "contract_id": "BsMFmVyhwqyKGvJeYnnx8FuACWA5AxHBHHGoUSCMTzG7",
+    "path": "/contracts.html"
+  },
+  {
+    "title": "Freenet Overview",
+    "snippet": "Freenet is a decentralized peer-to-peer network that stores and retrieves encrypted data chunks using nodes, routing, keys, and caching to provide anonymous and persistent content access.",
+    "tags": [
+      "p2p",
+      "decentralized",
+      "privacy",
+      "anonymity",
+      "network"
+    ],
+    "contract_id": "BsMFmVyhwqyKGvJeYnnx8FuACWA5AxHBHHGoUSCMTzG7",
+    "path": "/network.html"
+  },
+  {
+    "title": "Fora",
+    "snippet": "A platform hosting multiple public forums and imageboards with features for forum creation, activity tracking, and media preview.",
+    "tags": [
+      "forums",
+      "imageboards",
+      "media",
+      "discussion",
+      "technology"
+    ],
+    "contract_id": "BvbQPohf6micoP1CBneuhNoZUBMToy6UqW4AzodyaLMW",
+    "path": "/"
+  },
+  {
+    "title": "The Epstein Files Redaction Fight: Phang v. Blanche",
+    "snippet": "A detailed report on the legal case Phang v. Blanche concerning the Justice Department's appeals against a court order to publish redacted handwritten FBI interview notes related to the Epstein Files Transparency Act.",
+    "tags": [
+      "legal",
+      "justice department",
+      "epstein files",
+      "court case",
+      "transparency"
+    ],
+    "contract_id": "BwVAgGUfSPdQYb7icouDoYrbKH8B3uZ3mBHjNagynDjK",
+    "path": "/"
+  },
+  {
+    "title": "fnput",
+    "snippet": "A tool for publishing static files to Freenet, allowing public access without the ability to remove or edit them.",
+    "tags": [
+      "freenet",
+      "files",
+      "publishing",
+      "static",
+      "accessibility"
+    ],
+    "contract_id": "CAo4XknpaUU7zGjKFEsfp5Y3dj6Dj6P5GNgM3gNUw5Nj",
+    "path": "/"
+  },
+  {
+    "title": "FreeNames Directory",
+    "snippet": "A directory listing of registered site names and their corresponding identifiers within the FreeNames system.",
+    "tags": [
+      "directory",
+      "names",
+      "sites",
+      "registry",
+      "freenet"
+    ],
+    "contract_id": "CDC7PTxNxfaNnJ3RJs8UrNHTScpT2NTujhvUiwirVejE",
+    "path": "/"
+  },
+  {
+    "title": "Snake Game",
+    "snippet": "This resource features a simple implementation of the classic Snake game.",
+    "tags": [
+      "game",
+      "snake",
+      "arcade",
+      "entertainment",
+      "interactive"
+    ],
+    "contract_id": "CRrv5hpKry6Nh9HgTs1AMN3u7zaa72jV1Nn43ZjMYq2r",
+    "path": "/"
+  },
+  {
+    "title": "Freenet Blog",
+    "snippet": "A blog providing notes and analysis related to the Freenet project, including updates on software versions and features.",
+    "tags": [
+      "freenet",
+      "blog",
+      "software",
+      "updates",
+      "analysis"
+    ],
+    "contract_id": "CaK7kGohya2cLhoXQTLgBsrjDVLZKszD6ktexjRSaXCf",
+    "path": "/"
+  },
+  {
+    "title": "Freenet 0.2.152 CPU Compatibility Issue",
+    "snippet": "This page reports a technical issue with Freenet 0.2.152 crashing on Linux x86_64 CPUs lacking AVX2 instructions and details recovery steps and causes.",
+    "tags": [
+      "freenet",
+      "software",
+      "linux",
+      "cpu",
+      "bug"
+    ],
+    "contract_id": "CaK7kGohya2cLhoXQTLgBsrjDVLZKszD6ktexjRSaXCf",
+    "path": "/posts/avx2-crash-0-2-152/"
+  },
+  {
+    "title": "River native desktop app preview on Freenet Blog",
+    "snippet": "This page previews the River group chat app's native desktop version that integrates with Freenet, showing example chat data and describing its Freenet installation and connection process.",
+    "tags": [
+      "freenet",
+      "chat",
+      "desktop app",
+      "software",
+      "open source"
+    ],
+    "contract_id": "CaK7kGohya2cLhoXQTLgBsrjDVLZKszD6ktexjRSaXCf",
+    "path": "/posts/native-river-preview/"
+  },
+  {
+    "title": "Freenet Blog: One hosting decision replacing six eviction policies",
+    "snippet": "A technical blog post describing changes in Freenet version 0.2.173 that unify multiple eviction policies into a single resource-aware hosting decision.",
+    "tags": [
+      "freenet",
+      "software",
+      "eviction policies",
+      "resource management",
+      "peer-to-peer"
+    ],
+    "contract_id": "CaK7kGohya2cLhoXQTLgBsrjDVLZKszD6ktexjRSaXCf",
+    "path": "/posts/one-hosting-decision/"
+  },
+  {
+    "title": "Freenet Blog on Peer Version Updates",
+    "snippet": "A blog post on the Freenet network explaining the disconnection of peers running versions older than 0.2.122 and the update process for stuck nodes.",
+    "tags": [
+      "freenet",
+      "software update",
+      "peer-to-peer",
+      "network",
+      "version control"
+    ],
+    "contract_id": "CaK7kGohya2cLhoXQTLgBsrjDVLZKszD6ktexjRSaXCf",
+    "path": "/posts/stuck-peers/"
+  },
+  {
+    "title": "Freenet Blog on Signature Checks in Contracts",
+    "snippet": "A technical blog post discussing performance measurements and optimizations for signature verification in Freenet contracts running as WebAssembly modules.",
+    "tags": [
+      "freenet",
+      "weassembly",
+      "cryptography",
+      "performance",
+      "software development"
+    ],
+    "contract_id": "CaK7kGohya2cLhoXQTLgBsrjDVLZKszD6ktexjRSaXCf",
+    "path": "/posts/wasm-signature-speed/"
+  },
+  {
+    "title": "Freenet Shell JavaScript Utilities",
+    "snippet": "This resource contains JavaScript code snippets related to the Freenet shell environment, including tab title management and a geolocation API shim for sandboxed app frames.",
+    "tags": [
+      "javascript",
+      "freenet",
+      "shell",
+      "geolocation",
+      "sandbox"
+    ],
+    "contract_id": "Ch5S5guTNAontnYX2qTFLmHxAh2kLodU1xpoJjv4dx5J",
+    "path": "/"
+  },
+  {
+    "title": "Textbooks And Tear Gas: What French Students Demanded And How Police Answered",
+    "snippet": "A detailed report on the 2026 French high-school student protests over school conditions and the police response involving tear gas and arrests.",
+    "tags": [
+      "education",
+      "protests",
+      "police",
+      "france",
+      "students"
+    ],
+    "contract_id": "ChWzBFfTpBZ4TiQeKm7dUFpkYP2eX1cg46ip8aupw4Pk",
+    "path": "/"
+  },
+  {
+    "title": "TerraFlux — Freenet",
+    "snippet": "A web-based game interface on Freenet featuring tactical border duels and resource management elements.",
+    "tags": [
+      "game",
+      "strategy",
+      "freenet",
+      "tactical",
+      "multiplayer"
+    ],
+    "contract_id": "CioPD66TzmitHhLiivdUAwbbfroj813LNT5NkKYWkYEj",
+    "path": "/"
+  },
+  {
+    "title": "Land Of The Free, Count Of The Dead: What Mass Detention Costs A Nation Of Immigrants",
+    "snippet": "An investigative report detailing ICE detention funding, deaths in custody, related legal and political issues, and historical context of U.S. immigration policies.",
+    "tags": [
+      "immigration",
+      "detention",
+      "ice",
+      "u.s. policy",
+      "investigation"
+    ],
+    "contract_id": "Czme7QeZtmgDhwybzuttbAupjTUyBuwocmioRY1tRa31",
+    "path": "/"
+  },
+  {
+    "title": "Dozer Digital Freenet Guide",
+    "snippet": "A blog post explaining how to run a Freenet peer on NixOS using Docker.",
+    "tags": [
+      "freenet",
+      "nixos",
+      "docker",
+      "self-hosting",
+      "technology"
+    ],
+    "contract_id": "D2WhcoDkXb9fBuUYyY7Q9VQmhStrJVK3gw8YqtL7S7kn",
+    "path": "/"
+  },
+  {
+    "title": "filecraft key management interface",
+    "snippet": "A web-based interface for managing cryptographic key sets including generating, importing, and exporting keys within a delegate system.",
+    "tags": [
+      "cryptography",
+      "key management",
+      "web interface",
+      "security",
+      "freenet"
+    ],
+    "contract_id": "D9S3KiDWDy8C4tDmbR6BYu2H1EbSuvfi9BwKCamnU1DH",
+    "path": "/"
+  },
+  {
+    "title": "The Attic Arcade",
+    "snippet": "A curated storefront on Freenet offering free web games with various genres and age ratings, attributed to their creators.",
+    "tags": [
+      "games",
+      "freweb",
+      "arcade",
+      "free",
+      "freenet"
+    ],
+    "contract_id": "DBWUsj9gt88E3WD9tapM4qybQc2qwPu1JvAQYktgxNod",
+    "path": "/"
+  },
+  {
+    "title": "Modular Anonymity Chat",
+    "snippet": "A web-based ephemeral chat service on Freenet offering encrypted, operator-less rooms with no accounts or history.",
+    "tags": [
+      "chat",
+      "anonymous",
+      "encrypted",
+      "ephemeral",
+      "freenet"
+    ],
+    "contract_id": "DD9hRWDcgv3C53acDWoHnjkXR8hhJbmhiMTDgYmT95S9",
+    "path": "/"
+  },
+  {
+    "title": "The Petrodollar Trap: Fifty Years Of Oil Politics And The Bill Coming Due",
+    "snippet": "An article discussing the history and impact of the 1974 oil pricing agreement between the United States and Saudi Arabia, the rise of Gulf economies, and global oil reserves.",
+    "tags": [
+      "oil politics",
+      "petrodollar",
+      "saudi arabia",
+      "global economy",
+      "oil reserves"
+    ],
+    "contract_id": "DDTxfibgBPhTVa3kfasmaYHKAyNAroExdATdz7KLBQ22",
+    "path": "/"
+  },
+  {
+    "title": "LibreDome index",
+    "snippet": "A personal site named LibreDome hosting various types of content including pictures, audio, and documents, with possible redirections to related sites due to P2P network limitations.",
+    "tags": [
+      "personal site",
+      "pictures",
+      "audio",
+      "documents",
+      "p2p"
+    ],
+    "contract_id": "DF49PR5YeJVbJszrCioKteMDr4Efhq2niDwPon9agqf5",
+    "path": "/"
+  },
+  {
+    "title": "FreenetOnLine login screen",
+    "snippet": "A login interface for FreenetOnLine 0.1.0 allowing users to select a screen name, enter a password, and sign on, with guest access limited to browsing and reading public rooms.",
+    "tags": [
+      "chat",
+      "login",
+      "freenet",
+      "software",
+      "network"
+    ],
+    "contract_id": "DFQXCrSkGSfc8noEwg5kTcrqNhgWGtQuazs1q9FWPA3s",
+    "path": "/"
+  },
+  {
+    "title": "Kairos Freenet Time Oracle",
+    "snippet": "Kairos provides a peer-witnessed shared timestamp service with explicit confidence intervals for Freenet applications.",
+    "tags": [
+      "freenet",
+      "timestamp",
+      "time synchronization",
+      "peer-to-peer",
+      "oracle"
+    ],
+    "contract_id": "DWA62j25yachmcDhwrax7mGfUoFp8u68LpPfxBmLKYcZ",
+    "path": "/"
+  },
+  {
+    "title": "Section 601: Unredacted No. 017 Epstein Files",
+    "snippet": "A detailed report discussing the handling, release, and legal disputes over the Jeffrey Epstein investigation files and related political actions as of 2026.",
+    "tags": [
+      "epstein",
+      "transparency",
+      "legal",
+      "politics",
+      "documents"
+    ],
+    "contract_id": "Dd2ehRX4jquLumNaBhqBFaLzW9qqZLiMzhBM7EKW1nn5",
+    "path": "/"
+  },
+  {
+    "title": "asocial",
+    "snippet": "A decentralized social platform on Freenet for publishing, commenting, liking, and following user-generated posts and works.",
+    "tags": [
+      "social",
+      "decentralized",
+      "freonet",
+      "user-generated",
+      "comments"
+    ],
+    "contract_id": "DgNG4DX1CzhHxgrkhiU3DiXfaft3SZCFGeq45oF65cRD",
+    "path": "/"
+  },
+  {
+    "title": "Freenet Shell JavaScript Injection",
+    "snippet": "This resource contains JavaScript code snippets related to the Freenet shell environment, including scripts for managing document titles and geolocation API shims within sandboxed app frames.",
+    "tags": [
+      "javascript",
+      "freenet",
+      "sandbox",
+      "geolocation",
+      "webapi"
+    ],
+    "contract_id": "DkG6JqkcpVV2qDe7rdK5zU3WiyPzUny7PeYJEgGDra2r",
+    "path": "/"
+  },
+  {
+    "title": "Freenet decentralized platform",
+    "snippet": "Freenet is a peer-to-peer platform for decentralized apps that run without central servers or tracking and cannot be taken down.",
+    "tags": [
+      "p2p",
+      "decentralized",
+      "network",
+      "privacy",
+      "software"
+    ],
+    "contract_id": "E4m5WbaC4cdbpDjL82WfYUnrM9iMnfaaN8Tsn7UHPMjZ",
+    "path": "/"
+  },
+  {
+    "title": "Nvidia's Return: Huang's Testimony, Trump's Stake, National Security And The Money Loop",
+    "snippet": "A detailed report on Nvidia CEO Jensen Huang's resignation and reinstatement, related government investigations, stock market reactions, and associated national security issues.",
+    "tags": [
+      "nvidia",
+      "jensen huang",
+      "stock market",
+      "national security",
+      "government investigation"
+    ],
+    "contract_id": "EPUhTAhRxPSUbvjPX2inakKLAb6GTMD13PdnYYd5SQUq",
+    "path": "/"
+  },
+  {
+    "title": "Who Gets To Criticize Israel, And What It Costs",
+    "snippet": "An article discussing the distinction between governments and peoples in the context of criticism of Israel, covering related wars, public opinion, legal definitions, and political events.",
+    "tags": [
+      "politics",
+      "israel",
+      "criticism",
+      "antisemitism",
+      "war"
+    ],
+    "contract_id": "EQ9ffWLKV9WhsNe6ZQkGfuWB2QSs7bQxq9869aBXPtXR",
+    "path": "/"
+  },
+  {
+    "title": "Qikayon projects list",
+    "snippet": "A page listing various software projects including AI-driven therapeutic counseling, a Chrome addon, encryption webapp, visual effect, and a Python cipher demo.",
+    "tags": [
+      "software",
+      "projects",
+      "ai",
+      "encryption",
+      "chrome addon"
+    ],
+    "contract_id": "EQg4dhwttDnzcrm3fy6jfNBC56zmoKMMLMSXsDTfAUgN",
+    "path": "/"
+  },
+  {
+    "title": "Nvidia At Ground Zero: The Circular Funding, The Huang Resignation And What Nobody Has Proven",
+    "snippet": "A detailed report discussing Nvidia's financial filings, the resignation of its CEO Jensen Huang amid an affair and national security investigation, and related corporate and governmental responses as of late 2026.",
+    "tags": [
+      "nvidia",
+      "finance",
+      "corporate governance",
+      "national security",
+      "investigation"
+    ],
+    "contract_id": "ETxcbjrqRE8mcRykWQ4dRiqP4ouGuD1BgMwQcvznTB8g",
+    "path": "/"
+  },
+  {
+    "title": "Krono Independent News Archive",
+    "snippet": "A source-verified news archive categorizing reports by country, crime type, status, year, and city with options to view and contribute reports.",
+    "tags": [
+      "news",
+      "archive",
+      "crime",
+      "verification",
+      "reports"
+    ],
+    "contract_id": "EXaAB1Q3hQeg4Sq61Dxy1A1aEHBamaY2fFp2TEzK1us5",
+    "path": "/"
+  },
+  {
+    "title": "Delta Decentralized Website Builder on Freenet",
+    "snippet": "Delta is a decentralized content management system that allows users to create and publish cryptographically signed Markdown websites on the Freenet peer-to-peer network.",
+    "tags": [
+      "freenet",
+      "decentralized",
+      "cms",
+      "markdown",
+      "cryptography"
+    ],
+    "contract_id": "EqJ5YpEEV3XLqEvKWLQHFhGAac2qXzSUoE6k2zbdnXBr",
+    "path": "/"
+  },
+  {
+    "title": "Freenet Guestbook",
+    "snippet": "A decentralized guestbook application built in Rust/Dioxus for posting messages anonymously on the Freenet network.",
+    "tags": [
+      "freenet",
+      "guestbook",
+      "decentralized",
+      "anonymous",
+      "rust"
+    ],
+    "contract_id": "Esyi7mLWN5fdJBqeVNZGrgZo6RghQ4hy7bTAgEbDwBYJ",
+    "path": "/"
+  },
+  {
+    "title": "Freenet Operator Blocklist Proposal",
+    "snippet": "A proposal describing a local, operator-controlled blocklist mechanism for Freenet nodes to refuse specific contract instances without network-wide censorship.",
+    "tags": [
+      "freenet",
+      "blocklist",
+      "decentralized",
+      "network",
+      "proposal"
+    ],
+    "contract_id": "Etom2MjW1oEd21S2zRK7GYvoNBkQJ5FeSLvcoQSvCW2t",
+    "path": "/"
+  },
+  {
+    "title": "Radica - Decentralized Social Network on Freenet",
+    "snippet": "Radica is a decentralized social network accessible on Freenet that allows browsing public posts and requires signing in or creating a key to interact.",
+    "tags": [
+      "social network",
+      "decentralized",
+      "freenet",
+      "posts",
+      "community"
+    ],
+    "contract_id": "Ex88TLL48HQPA6CuYQuhc2zKFjcEdUeHbreNBrfVL2Sw",
+    "path": "/"
+  },
+  {
+    "title": "Profile of Tạ Quang Khôi, Software Engineer and AI Researcher",
+    "snippet": "Personal and professional profile page of Tạ Quang Khôi, a software engineer and founder from Vietnam specializing in AI agents, engineering drawing intelligence, and quantum computing.",
+    "tags": [
+      "software engineer",
+      "ai research",
+      "quantum computing",
+      "engineering",
+      "vietnam"
+    ],
+    "contract_id": "ExZQxzeSacXgYLLsXPhaZEp1MxYahWDVZ23HzBKJ3Lwx",
+    "path": "/"
+  },
+  {
+    "title": "FerryBot — River room directory",
+    "snippet": "A directory listing various River chat rooms on the Freenet network, including room names, member counts, and invite options.",
+    "tags": [
+      "directory",
+      "chat",
+      "freenet",
+      "rooms",
+      "network"
+    ],
+    "contract_id": "F86dYD2hJ8DLiiEDbuvPFGFBiE1JDevTZ8r3SnbCEg69",
+    "path": "/"
+  },
+  {
+    "title": "The Confidence Trade: 24-Year Yields, Blown-Up Leverage And The Funds Capping Their Exits",
+    "snippet": "An article discussing recent developments in U.S. Treasury yields, leveraged ETF crashes, private credit fund withdrawal caps, and related financial market events as of October 2026.",
+    "tags": [
+      "finance",
+      "treasury yields",
+      "leveraged etf",
+      "private credit funds",
+      "market analysis"
+    ],
+    "contract_id": "FBsLdn56cfBPpsjjs6RFNn8iuPvzDGZaMybksVrQNfLQ",
+    "path": "/"
+  },
+  {
+    "title": "Built To Hook: What Social Media Knew And The AI Rules We Need",
+    "snippet": "An article discussing internal research by social media companies on the harmful effects of their products on teenagers, related legal actions, and proposed regulatory responses to AI.",
+    "tags": [
+      "social media",
+      "mental health",
+      "legal cases",
+      "technology regulation",
+      "artificial intelligence"
+    ],
+    "contract_id": "FDgRd1YZ88ZMiCA9HVYw5aAUheBy76e6ojVaGtiAsb3t",
+    "path": "/"
+  },
+  {
+    "title": "The Hardware Hoard: How AI Giants Priced You Out Of Your Own Computer",
+    "snippet": "An article discussing how AI data centers have purchased large quantities of computer memory, drives, and chips, leading to shortages and price increases in consumer computer hardware.",
+    "tags": [
+      "ai",
+      "hardware",
+      "computers",
+      "memory",
+      "data centers"
+    ],
+    "contract_id": "FZFZQ5WpGKXYaBa1pRwyZk6cR6k1w6MUkay3R9MKwvxc",
+    "path": "/"
+  },
+  {
+    "title": "Freenet Shell JavaScript Injection",
+    "snippet": "This resource contains JavaScript code related to the Freenet shell environment, including scripts for managing document titles and geolocation API shims within sandboxed app frames.",
+    "tags": [
+      "javascript",
+      "freenet",
+      "sandbox",
+      "geolocation",
+      "webapi"
+    ],
+    "contract_id": "FinderTZGHAY8DWSeQPRMN9K3p884WsLTUCjjH4QSZqH",
+    "path": "/"
+  },
+  {
+    "title": "FreePlace Chat and Collaborative Pixel Art",
+    "snippet": "A chat interface for FreePlace, a collaborative pixel art project on Freenet where users place cryptographically signed pixels on a shared canvas with cooldowns and anti-spam measures.",
+    "tags": [
+      "freenet",
+      "chat",
+      "pixel art",
+      "collaboration",
+      "cryptography"
+    ],
+    "contract_id": "FxSDuJmw8bLzChk5ULFkPT9T27ojveBVakBZk8PrZYAu",
+    "path": "/"
+  },
+  {
+    "title": "Turn Game",
+    "snippet": "A web-based interface for creating and playing turn-based games such as Tic-Tac-Toe, showing connection errors and no active games or messages.",
+    "tags": [
+      "game",
+      "turn-based",
+      "tic-tac-toe",
+      "multiplayer",
+      "web"
+    ],
+    "contract_id": "G3BC4w8k2rgMtxoEQtJALjwPbhntGFmD4PoAwErPYJT9",
+    "path": "/"
+  },
+  {
+    "title": "[SECTION 601] Unredacted Field Manuals",
+    "snippet": "A series of investigative field manuals covering various political, financial, and technological topics, published on Freenet and mirrored on the open web.",
+    "tags": [
+      "investigative journalism",
+      "politics",
+      "finance",
+      "technology",
+      "field manuals"
+    ],
+    "contract_id": "GGSRK8muTzzeuai3hp3jPk7WX4NqsE8dJKLiNARmh3z3",
+    "path": "/"
+  },
+  {
+    "title": "Kushner's Two Jobs: The Unofficial Peace Envoy, The Foreign-Funded Affinity Fund And The Open Questions",
+    "snippet": "A detailed report discussing Jared Kushner's unofficial role as a peace envoy, his investment fund with significant foreign funding, related political controversies, and ongoing investigations as of 2026.",
+    "tags": [
+      "jared kushner",
+      "politics",
+      "diplomacy",
+      "investment fund",
+      "controversy"
+    ],
+    "contract_id": "GLAvVmWRngTpQCWjtRuqUuRUFT6FYcDdYV5VuoMzgW8Y",
+    "path": "/"
+  },
+  {
+    "title": "The BlueChip Bet: Government Computers and Anti-Surveillance Claims",
+    "snippet": "An article discussing Anduril and Qualcomm's BlueChip rugged laptop marketed as an anti-surveillance computer, its components' origin, and related government and defense industry connections.",
+    "tags": [
+      "technology",
+      "defense",
+      "computers",
+      "surveillance",
+      "hardware"
+    ],
+    "contract_id": "GtbxiUWyBPcgynJAnM62pdxgLMwEu5ddqJeWViuFBMBC",
+    "path": "/"
+  },
+  {
+    "title": "Fisherman's Horizon",
+    "snippet": "A Freenet-based service to pin and share lists of Freenet sites and apps accessible from any node.",
+    "tags": [
+      "freenet",
+      "decentralized",
+      "directory",
+      "identity",
+      "sharing"
+    ],
+    "contract_id": "GyMDcXWozt4JNAz7mwPSpt9hjNyvijQRe4JhXzPAXPWm",
+    "path": "/"
+  },
+  {
+    "title": "Viso persona profile on Freenet",
+    "snippet": "Viso is a Freenet-based service that stores a user's avatar, name, and bio in one place for use across multiple apps without accounts or tracking.",
+    "tags": [
+      "freenet",
+      "profile",
+      "avatar",
+      "decentralized",
+      "privacy"
+    ],
+    "contract_id": "GzHy3jnEtj26EoGqMsBpoawcY378hK9kp91rTcNYiAac",
+    "path": "/"
+  },
+  {
+    "title": "Cash And Access: Pardons, Paid Introductions, A Ballroom And A Press Secretary's Missing License",
+    "snippet": "A detailed investigative report discussing presidential pardons, lobbying, political donations, and related controversies during the Trump administration's second term.",
+    "tags": [
+      "investigative journalism",
+      "politics",
+      "pardon",
+      "lobbying",
+      "corruption"
+    ],
+    "contract_id": "H84xP7m1h8qZT8q7tdkWfJusDbev266VcN7qTUuvVQ4y",
+    "path": "/"
+  },
+  {
+    "title": "Freenet Net-Graph",
+    "snippet": "A graphical representation of network data within the Freenet platform.",
+    "tags": [
+      "freenet",
+      "network",
+      "graph",
+      "data",
+      "visualization"
+    ],
+    "contract_id": "HDNhnuFs6C1Rp1i2wpMvAcMLWvaRbgaNqHpropGQvPZr",
+    "path": "/"
+  },
+  {
+    "title": "Ante Guestbook",
+    "snippet": "A guestbook allowing users to post messages by committing computational effort instead of creating accounts.",
+    "tags": [
+      "guestbook",
+      "message board",
+      "computational proof",
+      "anonymous posting",
+      "freenet"
+    ],
+    "contract_id": "HLqqoWvQZMRy1JF9g1DV34VUeagCzgGvC4mNepSC6WWV",
+    "path": "/"
+  },
+  {
+    "title": "Kaquelka — Distant Worlds",
+    "snippet": "A web-based interactive environment featuring uncolonized virtual worlds with options to walk, listen to sound, save, sign in, and access leaderboards and chat.",
+    "tags": [
+      "interactive",
+      "virtual world",
+      "game",
+      "exploration",
+      "community"
+    ],
+    "contract_id": "HT5bH4jbGcJQ67zjmKFcRXiMF366FEVtvosn2498Q4BQ",
+    "path": "/"
+  },
+  {
+    "title": "Conscious Creation Collab Meditation",
+    "snippet": "A 23-minute guided heart coherence meditation by Dr. Sharada Devi focused on nervous system regulation and vitality, shared on the Freenet peer-to-peer network.",
+    "tags": [
+      "meditation",
+      "heart coherence",
+      "neuroscience",
+      "yoga",
+      "nervous system"
+    ],
+    "contract_id": "HdcsbjimMzftdUc3d3dLZD2hQezKB1g4zf1FHtSTM586",
+    "path": "/"
+  },
+  {
+    "title": "The Villain Script: Hasan Piker, The Influencer Economy And The Midterm Distraction",
+    "snippet": "An article analyzing the political controversy surrounding Twitch streamer Hasan Piker, including fabricated and real clips, media coverage, and political implications.",
+    "tags": [
+      "politics",
+      "media analysis",
+      "hasan piker",
+      "influencers",
+      "controversy"
+    ],
+    "contract_id": "HvJyi7pS3BkNUQVFtiV3VngHbuSUq8ffCmF613QZ4nQT",
+    "path": "/"
+  },
+  {
+    "title": "asocial on Freenet",
+    "snippet": "A social networking platform on Freenet allowing users to publish posts, comment, like, and follow others within a decentralized environment.",
+    "tags": [
+      "social network",
+      "freenet",
+      "decentralized",
+      "posts",
+      "comments"
+    ],
+    "contract_id": "Hzr1Gh39fWWtegS8LCLWpScnmrHdt6NN4HCmDq4Ryi2k",
+    "path": "/"
+  },
+  {
+    "title": "asocial on Freenet",
+    "snippet": "A decentralized Freenet platform for hosting small free browser games, web pages, pictures, sounds, videos, and links with social features like profiles, comments, and trust.",
+    "tags": [
+      "freenet",
+      "decentralized",
+      "browser games",
+      "social",
+      "open source"
+    ],
+    "contract_id": "Hzr1Gh39fWWtegS8LCLWpScnmrHdt6NN4HCmDq4Ryi2k",
+    "path": "/llms.txt"
+  },
+  {
+    "title": "Liquid democracy voting platform",
+    "snippet": "A web resource for creating and joining groups to participate in liquid democracy voting where users can vote directly or delegate their vote to trusted individuals.",
+    "tags": [
+      "liquid democracy",
+      "voting",
+      "delegation",
+      "groups",
+      "online platform"
+    ],
+    "contract_id": "J52J2Q7grC4RM7FfrLkekGpxoE2aDY9PjHBd4XD6ysQS",
+    "path": "/"
+  },
+  {
+    "title": "Freenet Communities Node",
+    "snippet": "A Freenet node hosting 15 user-created discussion communities on various topics including Linux, travel, prepping, and coffee.",
+    "tags": [
+      "freenet",
+      "communities",
+      "discussion",
+      "forums",
+      "user-generated"
+    ],
+    "contract_id": "J9TStthzWkKYUKbZT7NHthPskKxp2WFLhzkzSHzwu9tL",
+    "path": "/"
+  },
+  {
+    "title": "Freenet Communities Node",
+    "snippet": "A Freenet node hosting 15 user-created discussion communities on various topics including Linux, travel, prepping, and coffee.",
+    "tags": [
+      "freenet",
+      "communities",
+      "discussion",
+      "forums",
+      "user-generated"
+    ],
+    "contract_id": "J9TStthzWkKYUKbZT7NHthPskKxp2WFLhzkzSHzwu9tL",
+    "path": "/index.html"
+  },
+  {
+    "title": "whoiam connect demo",
+    "snippet": "A demonstration app that verifies ownership of a whoiam persona and fetches the profile from the persona's contract with signature verification.",
+    "tags": [
+      "identity",
+      "authentication",
+      "demo",
+      "webapp",
+      "persona"
+    ],
+    "contract_id": "JAcXM1A2SKCidVLqLo2MuTAekLD4QEgGF7KPAf4m9q42",
+    "path": "/"
+  },
+  {
+    "title": "Freenet Collab Draw",
+    "snippet": "A collaborative drawing tool that allows users to draw together in real-time by sharing a contract ID.",
+    "tags": [
+      "collaboration",
+      "drawing",
+      "real-time",
+      "freenet",
+      "web"
+    ],
+    "contract_id": "JCZAdouraT5oQrqrCtAHK1u5fVYyPvFkZKoM35o18CTf",
+    "path": "/"
+  },
+  {
+    "title": "Freenet Shared Todo List",
+    "snippet": "A shared and private todo list and note-taking application hosted on the Freenet network.",
+    "tags": [
+      "freenet",
+      "todo",
+      "notes",
+      "collaboration",
+      "decentralized"
+    ],
+    "contract_id": "JDJDZPwsPPANTRvVbjTciiGgASF1NFTAQm2c3hKBG693",
+    "path": "/"
+  },
+  {
+    "title": "The Nerd Reich: Who Owns The AI Build-Out",
+    "snippet": "A detailed journalistic report by Gil Durán examining the influence of a small group of investors on the AI economy, its governance, and related socio-political issues.",
+    "tags": [
+      "journalism",
+      "artificial intelligence",
+      "technology",
+      "politics",
+      "economy"
+    ],
+    "contract_id": "QeLXwdDFZEWGxzVFQtUYanWaU6tBunoL1R3yAQ3Tv87",
+    "path": "/"
+  },
+  {
+    "title": "Mecenate Griefing Escrow Interface",
+    "snippet": "A web interface for a griefing escrow service on Base and Base Sepolia blockchain testnets, requiring wallet connection and served from Freenet.",
+    "tags": [
+      "blockchain",
+      "escrow",
+      "wallet",
+      "freenet",
+      "griefing"
+    ],
+    "contract_id": "Y5omXUzKFd3crTrq29XvRZpiQyo4faR7mNpYwzkQaJQ",
+    "path": "/"
+  },
+  {
+    "title": "UXDEX Decentralized App Design",
+    "snippet": "UXDEX provides product and UX design services focused on decentralized applications and systems across fintech, infrastructure, and healthcare sectors.",
+    "tags": [
+      "ux design",
+      "decentralized apps",
+      "blockchain",
+      "healthcare",
+      "fintech"
+    ],
+    "contract_id": "iJe3qME7M8iCC3nienPCDTKQhtjq8tmyk3nm9Jjif3a",
+    "path": "/"
+  },
+  {
+    "title": "Same Here: tenant reporting tool",
+    "snippet": "Same Here is a free tool for tenants to anonymously report and view building maintenance issues via flyers and a shared online tally on the Freenet network.",
+    "tags": [
+      "tenant",
+      "maintenance",
+      "reporting",
+      "anonymous",
+      "freenet"
+    ],
+    "contract_id": "mHWTwDkydtat8WrQBDyXzHjx1Ho1PhYY5TDgqBUUx8J",
+    "path": "/"
+  },
+  {
+    "title": "River",
+    "snippet": "End-to-end encrypted group chat that runs entirely on Freenet.",
+    "tags": [
+      "chat",
+      "messaging",
+      "encrypted"
+    ],
+    "contract_id": "raAqMhMG7KUpXBU2SxgCQ3Vh4PYjttxdSWd9ftV7RLv",
+    "path": "/"
+  }
+]

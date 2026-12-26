@@ -1,0 +1,18 @@
+# build artifacts
+target/
+**/target/
+node_modules/
+web/node_modules/
+web/dist/
+
+# local secrets / keys (never commit)
+.secrets/
+*.key
+*.seed
+.env
+.env.*
+!.env.example
+
+# test artifacts
+test-results/
+playwright-report/

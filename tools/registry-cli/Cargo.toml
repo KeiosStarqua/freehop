@@ -1,0 +1,12 @@
+[package]
+name = "freehop-registry-cli"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[workspace]
+
+[dependencies]
+freehop-registry-contract = { path = "../../contracts/registry", default-features = false }
+hex = "0.4"
+serde_json = "1"

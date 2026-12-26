@@ -1,0 +1,41 @@
+[package]
+name = "freehop-registry-contract"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+# Isolated workspace: its own Cargo.lock is committed, and UI dependency bumps
+# cannot move this contract's WASM bytes (and therefore its address).
+[workspace]
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[features]
+contract = ["freenet-stdlib/contract"]
+default = ["freenet-main-contract"]
+freenet-main-contract = []
+trace = ["freenet-stdlib/trace"]
+
+[dependencies]
+freenet-stdlib = { version = "=0.12.4", features = ["contract"] }
+freenet-crypto = { version = "=0.1.1" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+blake3 = "1.8"
+hex = "0.4"
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+panic = "abort"
+
+# Post-quantum signature verification runs on every host on every update; keep
+# the verifier fast while the rest of the contract stays small.
+[profile.release.package.ml-dsa]
+opt-level = 3
+[profile.release.package.ed25519-dalek]
+opt-level = 3
+[profile.release.package.blake3]
+opt-level = 3
