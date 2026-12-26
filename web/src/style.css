@@ -279,6 +279,55 @@ body::before {
   }
 }
 
+.hop-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem 0.85rem;
+  margin-top: 0.7rem;
+  font-family: var(--mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.04em;
+  color: var(--ink-soft);
+}
+
+.hop-action {
+  padding: 0.22rem 0.6rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--ink-soft);
+  font: inherit;
+  letter-spacing: inherit;
+  cursor: pointer;
+}
+
+.hop-action:hover {
+  border-color: rgba(18, 20, 15, 0.35);
+  color: var(--ink);
+}
+
+.hop-action:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.hop-action:disabled {
+  cursor: default;
+  opacity: 0.45;
+}
+
+.hidden-note {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.hidden-note[hidden] {
+  display: none;
+}
+
 .micro {
   margin: 1.4rem 0 0;
   font-size: 0.88rem;
