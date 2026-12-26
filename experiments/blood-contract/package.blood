@@ -1,0 +1,9 @@
+Package {
+    name: "freeprobe"
+    version: "0.1.0"
+    src: "."
+    entry: "probe.main"
+    caps: []
+    test_caps: []
+    ffi: Ffi { symbols: ["*"] }
+}

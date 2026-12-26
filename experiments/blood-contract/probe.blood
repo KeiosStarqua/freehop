@@ -1,0 +1,242 @@
+namespace probe
+
+priv extern service Heap {
+    fn blood_alloc(size: std.ffi.CSize, align: std.ffi.CSize) -> std.ffi.MutPtr<u8> = "blood_alloc"
+}
+
+priv fn rd_u32(addr: u64) -> u32 needs { std.Unsafe } {
+    std.ffi.Ptr.from_raw<u32>(addr).read()
+}
+
+priv fn rd_u64(addr: u64) -> u64 needs { std.Unsafe } {
+    std.ffi.Ptr.from_raw<u64>(addr).read()
+}
+
+priv fn rd_u8(addr: u64) -> u8 needs { std.Unsafe } {
+    std.ffi.Ptr.from_raw<u8>(addr).read()
+}
+
+priv fn wr_u32(addr: u64, v: u32) needs { std.Unsafe } {
+    std.ffi.MutPtr.from_raw<u32>(addr).write(v)
+}
+
+priv fn wr_u64(addr: u64, v: u64) needs { std.Unsafe } {
+    std.ffi.MutPtr.from_raw<u64>(addr).write(v)
+}
+
+priv fn wr_u8(addr: u64, v: u8) needs { std.Unsafe } {
+    std.ffi.MutPtr.from_raw<u8>(addr).write(v)
+}
+
+@overflow(wrap)
+priv fn alloc_raw(size: u64) -> u64 needs { std.Unsafe, Heap } {
+    let n: u64 = if size == 0u64 { 8u64 } else { size }
+    let p = Heap.blood_alloc(std.ffi.CSize.from_u64(n), std.ffi.CSize.from_u64(8u64))
+    p.raw()
+}
+
+@overflow(wrap)
+priv fn put_u32(addr: u64, off: u64, v: u32) needs { std.Unsafe } {
+    wr_u8(addr + off, (v & 0xffu32).to_u8())
+    wr_u8(addr + off + 1u64, ((v >> 8u32) & 0xffu32).to_u8())
+    wr_u8(addr + off + 2u64, ((v >> 16u32) & 0xffu32).to_u8())
+    wr_u8(addr + off + 3u64, ((v >> 24u32) & 0xffu32).to_u8())
+}
+
+@overflow(wrap)
+priv fn put_u64(addr: u64, off: u64, v: u64) needs { std.Unsafe } {
+    let i: u64 = 0u64
+    while i < 8u64 {
+        wr_u8(addr + off + i, ((v >> (i * 8u64)) & 0xffu64).to_u8())
+        i += 1u64
+    }
+}
+
+@overflow(wrap)
+priv fn copy_bytes(dst: u64, src: u64, len: u64) needs { std.Unsafe } {
+    let i: u64 = 0u64
+    while i < len {
+        wr_u8(dst + i, rd_u8(src + i))
+        i += 1u64
+    }
+}
+
+// Legacy (one-shot) input buffer: data starts at `start`, length is the write
+// counter written by the host.
+priv fn input_of(builder: u64) -> (u64, u64) needs { std.Unsafe } {
+    let start: u64 = rd_u64(builder)
+    let capacity: u64 = rd_u32(builder + 8u64).to_u64()
+    let write_counter: u64 = rd_u64(builder + 24u64)
+    let written: u64 = rd_u32(write_counter).to_u64()
+    let len: u64 = if written < capacity { written } else { capacity }
+    (start, len)
+}
+
+@overflow(wrap)
+priv fn bytes_cmp(a: u64, alen: u64, b: u64, blen: u64) -> i32 needs { std.Unsafe } {
+    let n: u64 = if alen < blen { alen } else { blen }
+    let i: u64 = 0u64
+    while i < n {
+        let x: u8 = rd_u8(a + i)
+        let y: u8 = rd_u8(b + i)
+        if x < y { return -1i32 }
+        if x > y { return 1i32 }
+        i += 1u64
+    }
+    if alen < blen { return -1i32 }
+    if alen > blen { return 1i32 }
+    0i32
+}
+
+@overflow(wrap)
+priv fn fnv64(addr: u64, len: u64) -> u64 needs { std.Unsafe } {
+    let h: u64 = 0xcbf29ce484222325u64
+    let i: u64 = 0u64
+    while i < len {
+        h = (h ^ rd_u8(addr + i).to_u64()) * 0x100000001b3u64
+        i += 1u64
+    }
+    h
+}
+
+priv fn result_desc(kind: u32, payload: u64, size: u64) -> i64 needs { std.Unsafe, Heap } {
+    let desc: u64 = alloc_raw(16u64)
+    wr_u64(desc, payload)
+    put_u32(desc, 8u64, kind)
+    put_u32(desc, 12u64, size.to_u32())
+    desc.to_i64()
+}
+
+@export("__frnt__initiate_buffer")
+pub fn initiate_buffer(capacity: u32) -> i64 {
+    provide { std.Unsafe, Heap } {
+        let cap: u64 = capacity.to_u64()
+        let data: u64 = alloc_raw(if cap == 0u64 { 8u64 } else { cap })
+        let read_pos: u64 = alloc_raw(8u64)
+        let write_pos: u64 = alloc_raw(8u64)
+        wr_u32(read_pos, 0u32)
+        wr_u32(write_pos, 0u32)
+        let builder: u64 = alloc_raw(32u64)
+        wr_u64(builder + 0u64, data)
+        wr_u32(builder + 8u64, capacity)
+        wr_u32(builder + 12u64, 0u32)
+        wr_u64(builder + 16u64, read_pos)
+        wr_u64(builder + 24u64, write_pos)
+        builder.to_i64()
+    }
+}
+
+@export("validate_state")
+pub fn validate_state(_parameters: i64, _state: i64, _related: i64) -> i64 {
+    provide { std.Unsafe, Heap } {
+        // Result<ValidateResult, ContractError>::Ok(ValidateResult::Valid) = 8 zero bytes.
+        let payload: u64 = alloc_raw(8u64)
+        let i: u64 = 0u64
+        while i < 8u64 {
+            wr_u8(payload + i, 0u8)
+            i += 1u64
+        }
+        result_desc(0u32, payload, 8u64)
+    }
+}
+
+@export("update_state")
+pub fn update_state(_parameters: i64, state: i64, data: i64) -> i64 {
+    provide { std.Unsafe, Heap } {
+        let (cur_ptr, cur_len) = input_of(state.to_u64())
+        let (upd_ptr, upd_len) = input_of(data.to_u64())
+        let mut_best_ptr: u64 = cur_ptr
+        let mut_best_len: u64 = cur_len
+        let end: u64 = upd_ptr + upd_len
+        if upd_len >= 8u64 {
+            let count: u64 = rd_u64(upd_ptr)
+            let mut_pos: u64 = upd_ptr + 8u64
+            let idx: u64 = 0u64
+            while idx < count {
+                if mut_pos + 4u64 > end { break }
+                let variant: u32 = rd_u32(mut_pos)
+                mut_pos += 4u64
+                if variant <= 1u32 {
+                    if mut_pos + 8u64 > end { break }
+                    let n: u64 = rd_u64(mut_pos)
+                    mut_pos += 8u64
+                    if mut_pos + n > end { break }
+                    if bytes_cmp(mut_pos, n, mut_best_ptr, mut_best_len) > 0i32 {
+                        mut_best_ptr = mut_pos
+                        mut_best_len = n
+                    }
+                    mut_pos += n
+                } else if variant == 2u32 {
+                    if mut_pos + 8u64 > end { break }
+                    let n1: u64 = rd_u64(mut_pos)
+                    mut_pos += 8u64
+                    if mut_pos + n1 > end { break }
+                    if bytes_cmp(mut_pos, n1, mut_best_ptr, mut_best_len) > 0i32 {
+                        mut_best_ptr = mut_pos
+                        mut_best_len = n1
+                    }
+                    mut_pos += n1
+                    if mut_pos + 8u64 > end { break }
+                    let n2: u64 = rd_u64(mut_pos)
+                    mut_pos += 8u64
+                    if mut_pos + n2 > end { break }
+                    if bytes_cmp(mut_pos, n2, mut_best_ptr, mut_best_len) > 0i32 {
+                        mut_best_ptr = mut_pos
+                        mut_best_len = n2
+                    }
+                    mut_pos += n2
+                } else { break }
+                idx += 1u64
+            }
+        }
+        let size: u64 = 21u64 + mut_best_len
+        let payload: u64 = alloc_raw(size)
+        // Result::Ok = 0u32, Option::Some = 1u8, State bytes len u64, bytes, related len 0 u64.
+        put_u32(payload, 0u64, 0u32)
+        wr_u8(payload + 4u64, 1u8)
+        put_u64(payload, 5u64, mut_best_len)
+        copy_bytes(payload + 13u64, mut_best_ptr, mut_best_len)
+        put_u64(payload, 13u64 + mut_best_len, 0u64)
+        result_desc(2u32, payload, size)
+    }
+}
+
+@export("summarize_state")
+pub fn summarize_state(_parameters: i64, state: i64) -> i64 {
+    provide { std.Unsafe, Heap } {
+        let (state_ptr, state_len) = input_of(state.to_u64())
+        let h: u64 = fnv64(state_ptr, state_len)
+        // Result::Ok = 0u32, StateSummary len 8 u64, hash u64 LE.
+        let size: u64 = 20u64
+        let payload: u64 = alloc_raw(size)
+        put_u32(payload, 0u64, 0u32)
+        put_u64(payload, 4u64, 8u64)
+        put_u64(payload, 12u64, h)
+        result_desc(3u32, payload, size)
+    }
+}
+
+@export("get_state_delta")
+pub fn get_state_delta(_parameters: i64, state: i64, summary: i64) -> i64 {
+    provide { std.Unsafe, Heap } {
+        let (state_ptr, state_len) = input_of(state.to_u64())
+        let (sum_ptr, sum_len) = input_of(summary.to_u64())
+        let h: u64 = fnv64(state_ptr, state_len)
+        let same: bool = sum_len == 8u64 && rd_u64(sum_ptr) == h
+        if same {
+            // Result::Ok, StateDelta empty.
+            let payload: u64 = alloc_raw(12u64)
+            put_u32(payload, 0u64, 0u32)
+            put_u64(payload, 4u64, 0u64)
+            return result_desc(4u32, payload, 12u64)
+        }
+        let size: u64 = 12u64 + state_len
+        let payload: u64 = alloc_raw(size)
+        put_u32(payload, 0u64, 0u32)
+        put_u64(payload, 4u64, state_len)
+        copy_bytes(payload + 12u64, state_ptr, state_len)
+        result_desc(4u32, payload, size)
+    }
+}
+
+pub fn main() {}
