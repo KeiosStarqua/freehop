@@ -21,6 +21,21 @@
   `fdev execute update 7Qu4GokFCLM2WzaFK4zcHCecFckJm2ndwZjti6r2MPZX published/state-vN.json --as-state`.
   Removing a site: delete it, bump version, re-sign, update (lower versions never
   win the merge, so removals stick).
+- Pointer record workflow (`pointer-records.toml`, `scripts/sign-pointer-records.sh`,
+  `scripts/check-pointer-freshness.sh`): a 100-byte Ed25519-signed pointer at
+  fixed key `8cbwV4NMZ5cMKqzimb5jJxfpw4V9mJCVAfvwXhtwfV2r` names the registry's
+  current code hash (`app_id` `freehop.registry-contract`). The pointer author
+  Ed25519 key is derived from `.secrets/registry.seed` via freenet-crypto's v1
+  derivation (`AlgId::ED25519 = 0x0001`) — no second secret. After a deliberate
+  WASM change run `./scripts/sign-pointer-records.sh` (bumps version only when
+  code hash changed) and commit `pointer-records.toml` with the WASM. Both
+  pointer scripts require the release CLI at
+  `tools/registry-cli/target/release/freehop-registry-cli` (build it first;
+  `sign-pointer-records.sh` also needs `python3` with `tomllib`). The record is
+  signed offline for v1 but NOT yet published to the network; the pointer fixes
+  addressing only, not state survival across re-key. Keep tests `cfg(test)`-only
+  and verify `scripts/build-contracts.sh /tmp/...` stays byte-identical to
+  `published/registry.wasm` unless a re-key is intentional.
 - UI quirks discovered:
   - Gateway shell handles cross-contract links: plain `<a href>` navigates the
     same tab in current freenet-core; we use `target="_blank" rel="noopener"` so
@@ -30,6 +45,15 @@
   - Derive the WS URL from `location` (`wss:` on https); Vite dev proxies `/v1`
     to `http://127.0.0.1:7509` (`FREENET_NODE` overrides). Build with `base: "./"`
     for the gateway iframe; no external assets (gateway CSP blocks CDNs).
+  - `vite.config.ts` fails the build loudly if `published/contract-id.txt` is
+    missing/empty/malformed. UI subscribes via `GetRequest(key, false, true,
+    false)`; stdlib 0.4 delivers `UpdateDataType.StateUpdate` with full state in
+    `onContractUpdateNotification` (no separate SubscribeRequest needed).
+    Since stdlib has no public close API, `freenet.ts` closes its private `ws`
+    directly — revisit if stdlib is upgraded. User-local hide list lives in
+    `localStorage` key `freehop.hidden.v1` (contract_id|path), all-hidden falls
+    back to showing all with a note. The new UI is built locally but not yet
+    published to the live website container.
   - In the Playwright liveness test, navigate to the absolute gateway URL
     (`FREENET_BASE_URL`), use `page.frameLocator("iframe#app")`, and close any
     popup opened by the hop click. Kill headless Chrome after browser tests.

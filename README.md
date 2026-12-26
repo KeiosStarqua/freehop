@@ -12,16 +12,20 @@ the registry is a Freenet data contract read live from the visitor's node.
 contracts/registry/        Freenet data contract (Rust → WASM), own Cargo.lock
   src/lib.rs               hybrid-PQ-signed registry state + merge laws + tests
   freenet.toml
-tools/registry-cli/        native offline signer (keygen / params / sign)
+tools/registry-cli/        native offline signer and pointer tool
+  src/pointer.rs           pointer-record sign/verify + Ed25519 author key derivation
 registry/sites.json        147 discovered Freenet sites (seed list)
+pointer-records.toml       signed pointer record for freehop.registry-contract
 published/                 committed build artifacts: registry.wasm,
                            registry.parameters, state-v1.json, contract-id.txt
 web/                       TypeScript + Vite UI (vanilla TS, no framework)
-  src/freenet.ts           WebSocket GET of the registry contract state
-  src/main.ts              shuffle-bag random pick, live/snapshot status
+  src/freenet.ts           subscribed WebSocket read + live registry updates
+  src/main.ts              shuffle-bag random pick, live/snapshot status, local hide list
   src/style.css            cream/ink/vermilion single screen
   e2e/liveness.spec.ts     Playwright gateway smoke test
 scripts/build-contracts.sh canonical reproducible contract build
+scripts/check-pointer-freshness.sh offline CI gate for pointer-records.toml
+scripts/sign-pointer-records.sh    re-sign pointer record after a WASM re-key
 experiments/blood-contract/ whether Blood can build a Freenet contract (it can)
 FREENET.md                 contract identities and integration notes
 AGENTS.md                  notes for future agents
@@ -49,17 +53,31 @@ AGENTS.md                  notes for future agents
     (Freenet locators only).
   - Unit tests (`cargo test` in `contracts/registry`): merge laws, canonical
     encoding, hybrid signature presence, tampering every signed field fails,
-    wrong parameters fail, self-delta empty, summary smaller than state.
+    wrong parameters fail, self-delta empty, summary smaller than state, plus
+    validation bounds, malformed/oversized/unknown-field rejection, signature
+    tampering, merge/update ordering and batch laws, and summary determinism.
+    Tests are `cfg(test)`-only; the rebuilt WASM stays byte-identical to
+    `published/registry.wasm`.
   - `fdev verify-merge` result: 16/16 cases held, 0 violations on the committed
     WASM/params/states.
+  - **Pointer record** (`pointer-records.toml`): a 100-byte signed pointer at
+    the fixed pointer-contract key `8cbwV4NMZ5cMKqzimb5jJxfpw4V9mJCVAfvwXhtwfV2r`
+    names this registry's current code hash (`app_id`
+    `freehop.registry-contract`). The pointer author Ed25519 key is derived
+    from `.secrets/registry.seed` (no new secret). It solves addressing only;
+    state migration across a re-key remains a separate step. The signed record
+    is committed but **not yet published** to the network.
 - **UI** (`web/`) reads `published/contract-id.txt` at build time through Vite
-  `define` (`__REGISTRY_INSTANCE_ID__`) and GETs the registry via
-  `FreenetWsApi` derived from `window.location` (works on any host/port and in
-  the gateway shell). It renders immediately from the bundled seed list and
-  swaps to the live contract state when the GET lands (`live · N places on
-  Freenet`). The hop link is a plain `<a href target="_blank">` to
+  `define` (`__REGISTRY_INSTANCE_ID__`), failing the build loudly if the id is
+  missing or malformed. It renders immediately from the bundled seed list and
+  subscribes to the registry via `FreenetWsApi` (`GetRequest` with
+  `subscribe=true`, live `UpdateNotification` handling, reconnect + snapshot
+  fallback) derived from `window.location` (works on any host/port and in the
+  gateway shell). The hop link is a plain `<a href target="_blank">` to
   `/v1/contract/web/<contract_id><path>`; a shuffle bag avoids repeats and picks
-  the next destination right after a click.
+  the next destination right after a click. A user-local hide list
+  (`localStorage` key `freehop.hidden.v1`) drops destinations from the shuffle
+  bag, with a "Show all" reset and an all-hidden fallback.
 - **No external assets**: system fonts only, all JS/CSS bundled by Vite, relative
   `base: "./"` so the gateway iframe loads assets.
 
@@ -72,6 +90,18 @@ AGENTS.md                  notes for future agents
     up; losing it freezes the site at its current version).
 - **Registry contract id:** `7Qu4GokFCLM2WzaFK4zcHCecFckJm2ndwZjti6r2MPZX`
   (live with version 1, 147 sites).
+- **Registry pointer (not yet published):** pointer contract key
+  `8cbwV4NMZ5cMKqzimb5jJxfpw4V9mJCVAfvwXhtwfV2r`, `app_id`
+  `freehop.registry-contract`, author Ed25519 vk
+  `45fedad61c2b9ba4f117f3739ece2686119390d550ed245c752c763764dd3759`, version 1
+  pointing at code hash
+  `ba1480238e875cb5cb5be80939f38a96a11aaeb4cdd1be845ccaacab06ab1593`.
+  `pointer-records.toml` is signed offline; publishing the record to the
+  pointer contract is a separate network step (e.g. via `freenet-migrate`'s
+  `pointer-record` publisher).
+- **UI deployment note:** the live web container still serves the previously
+  published UI; the new subscribed/live-update + hide-list UI is in `web/dist/`
+  and needs `fdev website update ./web/dist --key freehop` to go live.
 - Verified live against the real node (7509): gateway liveness test passed
   (iframe shell, CSS weight 600, `live · 147 places on Freenet`, hop href valid
   and changing after click, no fatal console/network errors).
@@ -85,8 +115,11 @@ Local machine note: Rust builds here go through the shared `pueue` `rust` group
 # Contract WASM (canonical: throwaway target dir, remapped paths, fail-closed path check)
 ./scripts/build-contracts.sh
 
-# Native signer
-(cd tools/registry-cli && cargo build --release)
+# Native signer + pointer tool
+(cd tools/registry-cli && cargo test && cargo build --release)
+
+# Pointer-record freshness gate (requires the CLI above)
+./scripts/check-pointer-freshness.sh
 
 # Contract unit tests
 (cd contracts/registry && cargo test)
@@ -194,6 +227,15 @@ production registry.
   before doing anything else — losing either freezes that contract permanently.
 - `published/state-v1.json` is the live signed state; local test updates moved
   the isolated node to version 2 but the public registry is version 1.
+- Pointer record is signed and checked offline but not published; third parties
+  resolving it on the network will get nothing until it is published. State
+  survival across a re-key is not provided by the pointer; keep
+  `published/state-vN.json` and migrate explicitly.
+- The UI changes (live subscription, hide list, build-time id guard) are built
+  but not yet published to the live website contract.
+- `scripts/sign-pointer-records.sh` / `check-pointer-freshness.sh` need the
+  release CLI built at `tools/registry-cli/target/release/freehop-registry-cli`
+  (and `python3` with `tomllib` for the signer).
 - `published/state-vN` files are kept only when useful for reproducibility.
 - The registry lists 147 Atlas-discovered sites; links may rot or go offline —
   the UI only navigates, the destination contract loads from Freenet on demand.

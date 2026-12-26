@@ -20,6 +20,23 @@ Contract and app identities for FreeHop.
   UI embeds the instance id at build time (`published/contract-id.txt` →
   `__REGISTRY_INSTANCE_ID__`), so a re-key requires rebuilding/re-publishing the
   UI and carrying state forward with a new signed snapshot.
+- **Pointer record:** `pointer-records.toml` (signed offline, **not yet
+  published on the network**)
+  - `app_id`: `freehop.registry-contract`
+  - Pointer contract key (fixed GET address):
+    `8cbwV4NMZ5cMKqzimb5jJxfpw4V9mJCVAfvwXhtwfV2r`
+  - Pointer code hash:
+    `8wnAPaSRY1oYZCz723fdwK6BgzL6q8ozP3buVovXnt6v`
+  - Author Ed25519 verifying key (derive-from-seed, hex):
+    `45fedad61c2b9ba4f117f3739ece2686119390d550ed245c752c763764dd3759`
+  - Record version 1 names code hash
+    `ba1480238e875cb5cb5be80939f38a96a11aaeb4cdd1be845ccaacab06ab1593`
+    (`BLAKE3(published/registry.wasm)`).
+  - Resolve the pointer to get the current code hash, then derive the registry
+    key from it **plus FreeHop's own params** (`published/registry.parameters`),
+    not the pointer's. The pointer fixes addressing only; state under the old
+    key must be migrated separately. Offline gate:
+    `scripts/check-pointer-freshness.sh` (needs the built release CLI).
 
 ## web-container (FreeHop UI)
 
@@ -36,7 +53,10 @@ Contract and app identities for FreeHop.
 ## Integrations / notes
 
 - The UI reads the registry with a runtime-derived WebSocket URL
-  (`/v1/contract/command`), no auth token (the gateway shell injects it).
+  (`/v1/contract/command`), no auth token (the gateway shell injects it). It
+  subscribes to live updates (`GetRequest` subscribe=true) and keeps a
+  user-local hide list in `localStorage` (`freehop.hidden.v1`); neither writes
+  to the contract.
 - For an external integration: the registry is single-writer, so reading is
   safe; writing requires the seed. Do not pin a delegate key; there is no
   delegate.
