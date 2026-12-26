@@ -1,0 +1,54 @@
+# FreeHop's pointer records — stable identity for a contract that re-keys.
+#
+# A pointer record is a tiny contract at a FIXED address whose state names the
+# CURRENT code hash of one of FreeHop's artifacts. Third parties resolve it
+# instead of pinning a key, so they survive re-keys. See freenet-core#5194 and
+# the contract's README:
+# https://github.com/freenet/freenet-migrate/tree/main/contracts/pointer-contract
+#
+# This solves ADDRESSING ONLY. The registry still re-keys whenever
+# contracts/registry changes, and registry state under the old key must be
+# carried forward separately.
+#
+# ## What this file is for
+#
+# Every record carries its own signature, so `scripts/check-pointer-freshness.sh`
+# can prove, with no network and no key, that:
+#
+#   * the record is signed by `author_verifying_key` below, AND
+#   * it names the BLAKE3 of the WASM committed at `wasm_path` right now.
+#
+# A stale pointer is worse than no pointer: an integrator resolves it, gets a
+# confident answer, and derives a dead key.
+#
+# ## Editing this file
+#
+# Do not hand-edit `code_hash`, `version`, `state` or `pointer_key`. Run:
+#     ./scripts/sign-pointer-records.sh    # re-signs against the committed WASM
+# then commit the result. `version` is a monotonic counter per record; the
+# pointer contract treats a stale update as a silent no-op, so it must strictly
+# increase on every publish.
+#
+# Signing is offline; publishing the record to the network is a separate step.
+
+# The author identity: the Ed25519 key derived from the existing registry master
+# seed (`.secrets/registry.seed`) using freenet-crypto's v1 derivation
+# (`freenet-crypto v1 2026-12 signing-key seed`, AlgId::ED25519 = 0x0001). No new
+# secret is introduced. It is the same Ed25519 key as the registry's hybrid key
+# set, so losing the registry seed also freezes this pointer.
+author_verifying_key = "45fedad61c2b9ba4f117f3739ece2686119390d550ed245c752c763764dd3759"
+
+# The pointer contract's own frozen code hash. A CONSTANT, never recomputed:
+# every pointer address is BLAKE3(this || author_vk || app_id), so a locally
+# rebuilt pointer WASM would land every record at an address nobody else derives.
+pointer_code_hash = "8wnAPaSRY1oYZCz723fdwK6BgzL6q8ozP3buVovXnt6v"
+
+[[record]]
+app_id = "freehop.registry-contract"
+wasm_path = "published/registry.wasm"
+# The fixed address integrators GET, derived from pointer_code_hash and
+# (author_verifying_key || app_id).
+pointer_key = "8cbwV4NMZ5cMKqzimb5jJxfpw4V9mJCVAfvwXhtwfV2r"
+version = 1
+code_hash = "ba1480238e875cb5cb5be80939f38a96a11aaeb4cdd1be845ccaacab06ab1593"
+state = "00000001ba1480238e875cb5cb5be80939f38a96a11aaeb4cdd1be845ccaacab06ab1593d6d13ee088868a15e5186e5d4e45151b938abd35a5ca2512e64a81a0afebed9e82a5724b842d58957a22c3a03fee4e31c2bbc245f3c9784b9f106ae693764701"

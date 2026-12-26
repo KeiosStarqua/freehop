@@ -7,6 +7,14 @@ publish = false
 [workspace]
 
 [dependencies]
+blake3 = "1.8"
+bs58 = "0.5"
+ed25519-dalek = "2.2"
 freehop-registry-contract = { path = "../../contracts/registry", default-features = false }
 hex = "0.4"
+serde = { version = "1", features = ["derive"] }
 serde_json = "1"
+toml = "0.8"
+
+[dev-dependencies]
+freenet-crypto = "=0.1.1"
