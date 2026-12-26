@@ -30,8 +30,28 @@ const noopHandler: ResponseHandler = {
 export async function fetchRegistry(instanceId: string): Promise<Site[]> {
   if (!instanceId) throw new Error("registry contract id is not configured");
 
-  const api = new FreenetWsApi(wsUrl(), noopHandler, "");
+  let markOpen!: () => void;
+  let markFailed!: (err: Error) => void;
+  const opened = new Promise<void>((resolve, reject) => {
+    markOpen = resolve;
+    markFailed = reject;
+  });
+  const handler: ResponseHandler = {
+    ...noopHandler,
+    onOpen: () => markOpen(),
+    onClose: (code, reason) =>
+      markFailed(new Error(`connection closed (${code}${reason ? `: ${reason}` : ""})`)),
+  };
+
+  const api = new FreenetWsApi(wsUrl(), handler, "");
   try {
+    // WebApi::start connects asynchronously; wait for open before sending.
+    await Promise.race([
+      opened,
+      new Promise<never>((_, reject) =>
+        setTimeout(() => reject(new Error("connection timed out")), 15_000),
+      ),
+    ]);
     // GET needs only the instance id; don't fetch the contract WASM.
     const key = ContractKey.fromInstanceId(instanceId);
     const response = await api.get(new GetRequest(key, false, false, false));
