@@ -66,6 +66,7 @@ AGENTS.md                  notes for future agents
 ## Live deployment (2026-12-27)
 
 - **Website contract id:** `A3DVuAFRn9jmG9rR6JEDQjM7TwQMHt2btZXmbHXNbrp1`
+  - Public URL: https://web.freenet.org/v1/contract/web/A3DVuAFRn9jmG9rR6JEDQjM7TwQMHt2btZXmbHXNbrp1/
   - Local gateway URL: http://127.0.0.1:7509/v1/contract/web/A3DVuAFRn9jmG9rR6JEDQjM7TwQMHt2btZXmbHXNbrp1/
   - Owner key: `~/.config/freenet/website-keys/freehop.toml` (mode 0600 — back it
     up; losing it freezes the site at its current version).
