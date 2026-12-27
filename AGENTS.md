@@ -31,9 +31,10 @@
   code hash changed) and commit `pointer-records.toml` with the WASM. Both
   pointer scripts require the release CLI at
   `tools/registry-cli/target/release/freehop-registry-cli` (build it first;
-  `sign-pointer-records.sh` also needs `python3` with `tomllib`). The record is
-  signed offline for v1 but NOT yet published to the network; the pointer fixes
-  addressing only, not state survival across re-key. Keep tests `cfg(test)`-only
+  `sign-pointer-records.sh` also needs `python3` with `tomllib`). The v1 record
+  is published on the network (2026-12-27; read-back matched the signed state);
+  the pointer fixes addressing only, not state survival across re-key. Keep
+  tests `cfg(test)`-only
   and verify `scripts/build-contracts.sh /tmp/...` stays byte-identical to
   `published/registry.wasm` unless a re-key is intentional.
 - UI quirks discovered:
@@ -52,8 +53,9 @@
     Since stdlib has no public close API, `freenet.ts` closes its private `ws`
     directly — revisit if stdlib is upgraded. User-local hide list lives in
     `localStorage` key `freehop.hidden.v1` (contract_id|path), all-hidden falls
-    back to showing all with a note. The new UI is built locally but not yet
-    published to the live website container.
+    back to showing all with a note. The current UI (including the review card
+    and Skip/Next) is published to the live website container (version
+    1798346567).
   - The hop card shows the candidate's title, snippet and tag chips for review.
     Clicking the card still opens the site in a new tab; the Skip and Next
     buttons below it advance to the next pick in place (no navigation).

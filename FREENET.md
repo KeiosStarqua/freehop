@@ -20,8 +20,8 @@ Contract and app identities for FreeHop.
   UI embeds the instance id at build time (`published/contract-id.txt` →
   `__REGISTRY_INSTANCE_ID__`), so a re-key requires rebuilding/re-publishing the
   UI and carrying state forward with a new signed snapshot.
-- **Pointer record:** `pointer-records.toml` (signed offline, **not yet
-  published on the network**)
+- **Pointer record:** `pointer-records.toml` (signed and **published on the
+  network**, version 1, read-back verified)
   - `app_id`: `freehop.registry-contract`
   - Pointer contract key (fixed GET address):
     `8cbwV4NMZ5cMKqzimb5jJxfpw4V9mJCVAfvwXhtwfV2r`
@@ -46,7 +46,7 @@ Contract and app identities for FreeHop.
   (`~/.config/freenet/website-keys/freehop.toml` — back it up; mode 0600).
 - **UI contract id:** `A3DVuAFRn9jmG9rR6JEDQjM7TwQMHt2btZXmbHXNbrp1`
   - Local gateway URL: http://127.0.0.1:7509/v1/contract/web/A3DVuAFRn9jmG9rR6JEDQjM7TwQMHt2btZXmbHXNbrp1/
-  - Published 2026-12-27 (version 1798302046) on the network-facing node.
+  - Published 2026-12-27 (version 1798346567) on the network-facing node.
 - **Upgrades:** publish with `fdev website update ./web/dist --key freehop`; the
   URL stays fixed while the key and container WASM stay the same.
 

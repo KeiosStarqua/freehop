@@ -66,7 +66,7 @@ AGENTS.md                  notes for future agents
     `freehop.registry-contract`). The pointer author Ed25519 key is derived
     from `.secrets/registry.seed` (no new secret). It solves addressing only;
     state migration across a re-key remains a separate step. The signed record
-    is committed but **not yet published** to the network.
+    is committed and **published** to the network (version 1).
 - **UI** (`web/`) reads `published/contract-id.txt` at build time through Vite
   `define` (`__REGISTRY_INSTANCE_ID__`), failing the build loudly if the id is
   missing or malformed. It renders immediately from the bundled seed list and
@@ -90,18 +90,17 @@ AGENTS.md                  notes for future agents
     up; losing it freezes the site at its current version).
 - **Registry contract id:** `7Qu4GokFCLM2WzaFK4zcHCecFckJm2ndwZjti6r2MPZX`
   (live with version 1, 147 sites).
-- **Registry pointer (not yet published):** pointer contract key
+- **Registry pointer (published):** pointer contract key
   `8cbwV4NMZ5cMKqzimb5jJxfpw4V9mJCVAfvwXhtwfV2r`, `app_id`
   `freehop.registry-contract`, author Ed25519 vk
   `45fedad61c2b9ba4f117f3739ece2686119390d550ed245c752c763764dd3759`, version 1
   pointing at code hash
   `ba1480238e875cb5cb5be80939f38a96a11aaeb4cdd1be845ccaacab06ab1593`.
-  `pointer-records.toml` is signed offline; publishing the record to the
-  pointer contract is a separate network step (e.g. via `freenet-migrate`'s
-  `pointer-record` publisher).
-- **UI deployment note:** the live web container still serves the previously
-  published UI; the new subscribed/live-update + hide-list UI is in `web/dist/`
-  and needs `fdev website update ./web/dist --key freehop` to go live.
+  Published 2026-12-27 via the pointer contract (read-back matched the signed
+  100-byte state).
+- **UI deployment:** the live web container was updated to the current `web/dist`
+  (review card with snippet/tags + Skip/Next, live registry subscription,
+  hide-list, build-time id guard; website version 1798346567).
 - Verified live against the real node (7509): gateway liveness test passed
   (iframe shell, CSS weight 600, `live · 147 places on Freenet`, hop href valid
   and changing after click, no fatal console/network errors).
@@ -227,12 +226,12 @@ production registry.
   before doing anything else — losing either freezes that contract permanently.
 - `published/state-v1.json` is the live signed state; local test updates moved
   the isolated node to version 2 but the public registry is version 1.
-- Pointer record is signed and checked offline but not published; third parties
-  resolving it on the network will get nothing until it is published. State
-  survival across a re-key is not provided by the pointer; keep
-  `published/state-vN.json` and migrate explicitly.
-- The UI changes (live subscription, hide list, build-time id guard) are built
-  but not yet published to the live website contract.
+- Pointer record is published (version 1); state survival across a re-key is
+  not provided by the pointer — keep `published/state-vN.json` and migrate
+  explicitly.
+- The live UI was published from `web/dist` (website version 1798346567);
+  rebuild and republish with `fdev website update ./web/dist --key freehop`
+  after future UI changes.
 - `scripts/sign-pointer-records.sh` / `check-pointer-freshness.sh` need the
   release CLI built at `tools/registry-cli/target/release/freehop-registry-cli`
   (and `python3` with `tomllib` for the signer).
