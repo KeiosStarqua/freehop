@@ -54,6 +54,9 @@
     `localStorage` key `freehop.hidden.v1` (contract_id|path), all-hidden falls
     back to showing all with a note. The new UI is built locally but not yet
     published to the live website container.
+  - The hop card shows the candidate's title, snippet and tag chips for review.
+    Clicking the card still opens the site in a new tab; the Skip and Next
+    buttons below it advance to the next pick in place (no navigation).
   - In the Playwright liveness test, navigate to the absolute gateway URL
     (`FREENET_BASE_URL`), use `page.frameLocator("iframe#app")`, and close any
     popup opened by the hop click. Kill headless Chrome after browser tests.

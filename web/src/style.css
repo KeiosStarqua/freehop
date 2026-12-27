@@ -184,7 +184,7 @@ body::before {
   display: flex;
   flex-direction: column;
   gap: 0.85rem;
-  width: min(100%, 30rem);
+  width: min(100%, 34rem);
   margin-top: clamp(2.2rem, 5vw, 3.2rem);
   padding: 1.15rem 1.25rem 1.05rem;
   border-radius: 1.35rem;
@@ -267,6 +267,33 @@ body::before {
   white-space: nowrap;
   text-overflow: ellipsis;
   color: rgba(243, 239, 228, 0.8);
+}
+
+.hop-snippet {
+  font-size: 0.86rem;
+  line-height: 1.5;
+  color: rgba(243, 239, 228, 0.78);
+}
+
+.hop-snippet[hidden],
+.hop-tags[hidden] {
+  display: none;
+}
+
+.hop-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+
+.hop-tag {
+  padding: 0.14rem 0.5rem;
+  border: 1px solid rgba(243, 239, 228, 0.2);
+  border-radius: 999px;
+  font-family: var(--mono);
+  font-size: 0.64rem;
+  letter-spacing: 0.04em;
+  color: rgba(243, 239, 228, 0.72);
 }
 
 .hop.is-flashing .hop-arrow {

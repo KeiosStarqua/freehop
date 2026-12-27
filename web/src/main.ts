@@ -15,6 +15,10 @@ const el = <T extends HTMLElement>(id: string): T => {
 
 const hopLink = el<HTMLAnchorElement>("hop");
 const hopTitle = el<HTMLSpanElement>("hop-title");
+const hopSnippet = el<HTMLSpanElement>("hop-snippet");
+const hopTags = el<HTMLSpanElement>("hop-tags");
+const skipBtn = el<HTMLButtonElement>("skip-site");
+const nextBtn = el<HTMLButtonElement>("next-site");
 const statusEl = el<HTMLDivElement>("status");
 const statusText = el<HTMLSpanElement>("status-text");
 const countEl = el<HTMLSpanElement>("count");
@@ -107,6 +111,8 @@ function renderStatus() {
 function renderHiddenUi() {
   countEl.textContent = String(visibleSites().length);
   hideBtn.disabled = !current;
+  skipBtn.disabled = !current;
+  nextBtn.disabled = !current;
   hideBtn.setAttribute(
     "aria-label",
     current ? `Hide ${current.title} from future hops` : "Hide this site from future hops",
@@ -140,9 +146,20 @@ function pickNext() {
   current = next;
   hopLink.href = hrefFor(next);
   hopTitle.textContent = next.title;
+  hopSnippet.textContent = next.snippet ?? "";
+  hopSnippet.hidden = !next.snippet;
+  hopTags.replaceChildren(
+    ...(next.tags ?? []).map((tag) => {
+      const chip = document.createElement("span");
+      chip.className = "hop-tag";
+      chip.textContent = tag;
+      return chip;
+    }),
+  );
+  hopTags.hidden = !next.tags?.length;
   hopLink.setAttribute(
     "aria-label",
-    `Take me to a random Freenet site: ${next.title}`,
+    `Open this Freenet site in a new tab: ${next.title}`,
   );
   renderHiddenUi();
 }
@@ -161,13 +178,26 @@ function applySites(nextSites: Site[], label: "live" | "snapshot") {
   pickNext();
 }
 
-hopLink.addEventListener("click", () => {
-  // The anchor opens the current pick; prepare the next one for the return visit.
+function flashHop() {
   hopLink.classList.remove("is-flashing");
   void hopLink.offsetWidth;
   hopLink.classList.add("is-flashing");
+}
+
+hopLink.addEventListener("click", () => {
+  // The anchor opens the current pick; prepare the next one for the return visit.
+  flashHop();
   window.setTimeout(pickNext, 250);
 });
+
+// Skip/Next move to another pick without opening the page in a new tab.
+for (const btn of [skipBtn, nextBtn]) {
+  btn.addEventListener("click", () => {
+    if (!current) return;
+    pickNext();
+    flashHop();
+  });
+}
 
 hideBtn.addEventListener("click", () => {
   if (!current) return;
